@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { LineInfo, StationRecord } from '../types/metro';
+import { resolvePublicUrl } from '../utils/assetUrl';
 
 interface StationInfoPanelProps {
   station: StationRecord | null;
@@ -145,7 +146,7 @@ export function StationInfoPanel({
           <figure className="emblem-figure">
             <img
               className="emblem-image"
-              src={station.imagePath}
+              src={resolvePublicUrl(station.imagePath)}
               alt={`${station.displayName} 站徽原图`}
               loading="lazy"
               onError={() => setImageError(true)}

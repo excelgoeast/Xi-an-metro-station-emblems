@@ -9,8 +9,10 @@ import {
   zoomViewBoxAt,
 } from '../utils/viewBox';
 
+import { resolvePublicUrl } from '../utils/assetUrl';
+
 const SVG_NS = 'http://www.w3.org/2000/svg';
-const MAP_SVG_URL = '/map/xian-metro-station-emblems.svg?v=20261223';
+const MAP_SVG_URL = resolvePublicUrl('map/xian-metro-station-emblems.svg?v=20261223');
 const DRAG_THRESHOLD_PX = 5;
 
 export interface FocusRequest {
