@@ -1,0 +1,6829 @@
+[
+  {
+    "stationId": "huxian",
+    "svgElementId": "户县",
+    "svgContainer": "Line_XH",
+    "displayName": "户县",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-xh"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 234.09,
+      "y": 1811.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/huxian.jpg",
+    "sourceImageFile": "assets/source/image/XH-户县.jpg"
+  },
+  {
+    "stationId": "caotan",
+    "svgElementId": "草滩",
+    "svgContainer": "Line_2",
+    "displayName": "草滩",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-2"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1407.57,
+      "y": 370.08,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/caotan.jpg",
+    "sourceImageFile": "assets/source/image/2-草滩.jpg"
+  },
+  {
+    "stationId": "honghui-hospital-north",
+    "svgElementId": "红会医院北区",
+    "svgContainer": "Line_2",
+    "displayName": "红会医院北区",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-2"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "path",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1359.23,
+      "y": 418.0,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/honghui-hospital-north.jpg",
+    "sourceImageFile": "assets/source/image/2-红会医院北区.jpg"
+  },
+  {
+    "stationId": "beiyuan",
+    "svgElementId": "北苑",
+    "svgContainer": "Line_2",
+    "displayName": "北苑",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-2"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "path",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.25,
+      "y": 557.25,
+      "width": 34.02,
+      "height": 34.01
+    },
+    "imagePath": "/emblems/beiyuan.jpg",
+    "sourceImageFile": "assets/source/image/2-北苑.jpg"
+  },
+  {
+    "stationId": "fengcheng-10-lu",
+    "svgElementId": "凤城十路",
+    "svgContainer": "Line_2",
+    "displayName": "凤城十路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-2"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "path",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.26,
+      "y": 610.0,
+      "width": 34.01,
+      "height": 34.04
+    },
+    "imagePath": "/emblems/fengcheng-10-lu.jpg",
+    "sourceImageFile": "assets/source/image/2-凤城十路.jpg"
+  },
+  {
+    "stationId": "fengcheng-5-lu",
+    "svgElementId": "凤城五路",
+    "svgContainer": "Line_2",
+    "displayName": "凤城五路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-2"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.26,
+      "y": 751.87,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/fengcheng-5-lu.jpg",
+    "sourceImageFile": "assets/source/image/2-凤城五路.jpg"
+  },
+  {
+    "stationId": "daminggong-west",
+    "svgElementId": "大明宫西",
+    "svgContainer": "Line_2",
+    "displayName": "大明宫西",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-2"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "path",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.28,
+      "y": 891.28,
+      "width": 34.01,
+      "height": 34.01
+    },
+    "imagePath": "/emblems/daminggong-west.jpg",
+    "sourceImageFile": "assets/source/image/2-大明宫西.jpg"
+  },
+  {
+    "stationId": "longshouyuan",
+    "svgElementId": "龙首原",
+    "svgContainer": "Line_2",
+    "displayName": "龙首原",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-2"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.26,
+      "y": 966.51,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/longshouyuan.jpg",
+    "sourceImageFile": "assets/source/image/2-龙首原.jpg"
+  },
+  {
+    "stationId": "anyuanmen",
+    "svgElementId": "安远门",
+    "svgContainer": "Line_2",
+    "displayName": "安远门",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-2"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.26,
+      "y": 1040.86,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/anyuanmen.jpg",
+    "sourceImageFile": "assets/source/image/2-安远门.jpg"
+  },
+  {
+    "stationId": "yongningmen",
+    "svgElementId": "永宁门",
+    "svgContainer": "Line_2",
+    "displayName": "永宁门",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-2"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.47,
+      "y": 1261.79,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/yongningmen.jpg",
+    "sourceImageFile": "assets/source/image/2-永宁门.jpg"
+  },
+  {
+    "stationId": "tiyuchang",
+    "svgElementId": "体育场",
+    "svgContainer": "Line_2",
+    "displayName": "体育场",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-2"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.47,
+      "y": 1395.85,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/tiyuchang.jpg",
+    "sourceImageFile": "assets/source/image/2-体育场.jpg"
+  },
+  {
+    "stationId": "balicun",
+    "svgElementId": "八里村",
+    "svgContainer": "Line_2",
+    "displayName": "八里村",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-2"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.47,
+      "y": 1524.93,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/balicun.jpg",
+    "sourceImageFile": "assets/source/image/2-八里村.jpg"
+  },
+  {
+    "stationId": "sanyao",
+    "svgElementId": "三爻",
+    "svgContainer": "Line_2",
+    "displayName": "三爻",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-2"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.47,
+      "y": 1666.3,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/sanyao.jpg",
+    "sourceImageFile": "assets/source/image/2-三爻.jpg"
+  },
+  {
+    "stationId": "fengqiyuan",
+    "svgElementId": "凤栖原",
+    "svgContainer": "Line_2",
+    "displayName": "凤栖原",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-2"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.47,
+      "y": 1740.42,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/fengqiyuan.jpg",
+    "sourceImageFile": "assets/source/image/2-凤栖原.jpg"
+  },
+  {
+    "stationId": "weiqu-south",
+    "svgElementId": "韦曲南",
+    "svgContainer": "Line_2",
+    "displayName": "韦曲南",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-2"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.47,
+      "y": 1878.71,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/weiqu-south.jpg",
+    "sourceImageFile": "assets/source/image/2-韦曲南.jpg"
+  },
+  {
+    "stationId": "hejiaying",
+    "svgElementId": "何家营",
+    "svgContainer": "Line_2",
+    "displayName": "何家营",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-2"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.47,
+      "y": 1940.52,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/hejiaying.jpg",
+    "sourceImageFile": "assets/source/image/2-何家营.jpg"
+  },
+  {
+    "stationId": "changninggong",
+    "svgElementId": "常宁宫",
+    "svgContainer": "Line_2",
+    "displayName": "常宁宫",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-2"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.47,
+      "y": 2002.13,
+      "width": 33.74,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/changninggong.jpg",
+    "sourceImageFile": "assets/source/image/2-常宁宫.jpg"
+  },
+  {
+    "stationId": "xianyang-west",
+    "svgElementId": "咸阳西站-2",
+    "svgContainer": "Line_1",
+    "displayName": "咸阳西站",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "path",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 59.89,
+      "y": 734.86,
+      "width": 34.02,
+      "height": 34.01
+    },
+    "imagePath": "/emblems/xianyang-west.jpg",
+    "sourceImageFile": "assets/source/image/1-咸阳西站.jpg"
+  },
+  {
+    "stationId": "baoquan-lu",
+    "svgElementId": "宝泉路",
+    "svgContainer": "Line_1",
+    "displayName": "宝泉路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "path",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 105.17,
+      "y": 780.37,
+      "width": 34.01,
+      "height": 34.01
+    },
+    "imagePath": "/emblems/baoquan-lu.jpg",
+    "sourceImageFile": "assets/source/image/1-宝泉路.jpg"
+  },
+  {
+    "stationId": "zhonghua-west-lu",
+    "svgElementId": "中华西路",
+    "svgContainer": "Line_1",
+    "displayName": "中华西路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 151.48,
+      "y": 825.89,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/zhonghua-west-lu.jpg",
+    "sourceImageFile": "assets/source/image/1-中华西路.jpg"
+  },
+  {
+    "stationId": "angu",
+    "svgElementId": "安谷",
+    "svgContainer": "Line_1",
+    "displayName": "安谷",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 240.76,
+      "y": 862.59,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/angu.jpg",
+    "sourceImageFile": "assets/source/image/1-安谷.jpg"
+  },
+  {
+    "stationId": "chenyangzhai",
+    "svgElementId": "陈杨寨",
+    "svgContainer": "Line_1",
+    "displayName": "陈杨寨",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 301.3,
+      "y": 862.59,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/chenyangzhai.jpg",
+    "sourceImageFile": "assets/source/image/1-陈杨寨.jpg"
+  },
+  {
+    "stationId": "baimahe",
+    "svgElementId": "白马河",
+    "svgContainer": "Line_1",
+    "displayName": "白马河",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 361.83,
+      "y": 862.59,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/baimahe.jpg",
+    "sourceImageFile": "assets/source/image/1-白马河.jpg"
+  },
+  {
+    "stationId": "shaanxi-tcm-university",
+    "svgElementId": "陕西中医药大学",
+    "svgContainer": "Line_1",
+    "displayName": "陕西中医药大学",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 422.37,
+      "y": 862.59,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/shaanxi-tcm-university.jpg",
+    "sourceImageFile": "assets/source/image/1-陕西中医药大学.jpg"
+  },
+  {
+    "stationId": "fenghe-forest-park",
+    "svgElementId": "沣河森林公园",
+    "svgContainer": "Line_1",
+    "displayName": "沣河森林公园",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 482.89,
+      "y": 862.59,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/fenghe-forest-park.jpg",
+    "sourceImageFile": "assets/source/image/1-沣河森林公园.jpg"
+  },
+  {
+    "stationId": "beihuai",
+    "svgElementId": "北槐",
+    "svgContainer": "Line_1",
+    "displayName": "北槐",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 543.43,
+      "y": 863.08,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/beihuai.jpg",
+    "sourceImageFile": "assets/source/image/1-北槐.jpg"
+  },
+  {
+    "stationId": "fengdong-ftz-park",
+    "svgElementId": "沣东自贸园",
+    "svgContainer": "Line_1",
+    "displayName": "沣东自贸园",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "path",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 696.48,
+      "y": 891.38,
+      "width": 34.0,
+      "height": 33.7
+    },
+    "imagePath": "/emblems/fengdong-ftz-park.jpg",
+    "sourceImageFile": "assets/source/image/1-沣东自贸园.jpg"
+  },
+  {
+    "stationId": "houweizhai",
+    "svgElementId": "后卫寨",
+    "svgContainer": "Line_1",
+    "displayName": "后卫寨",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "path",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 740.1,
+      "y": 934.47,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/houweizhai.jpg",
+    "sourceImageFile": "assets/source/image/1-后卫寨.jpg"
+  },
+  {
+    "stationId": "sanqiao",
+    "svgElementId": "三桥",
+    "svgContainer": "Line_1",
+    "displayName": "三桥",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "path",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 783.24,
+      "y": 977.67,
+      "width": 34.01,
+      "height": 33.99
+    },
+    "imagePath": "/emblems/sanqiao.jpg",
+    "sourceImageFile": "assets/source/image/1-三桥.jpg"
+  },
+  {
+    "stationId": "zaohe",
+    "svgElementId": "皂河",
+    "svgContainer": "Line_1",
+    "displayName": "皂河",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "path",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 827.2,
+      "y": 1021.85,
+      "width": 34.01,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/zaohe.jpg",
+    "sourceImageFile": "assets/source/image/1-皂河.jpg"
+  },
+  {
+    "stationId": "zaoyuan",
+    "svgElementId": "枣园",
+    "svgContainer": "Line_1",
+    "displayName": "枣园",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "path",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 871.32,
+      "y": 1065.2,
+      "width": 33.78,
+      "height": 34.42
+    },
+    "imagePath": "/emblems/zaoyuan.jpg",
+    "sourceImageFile": "assets/source/image/1-枣园.jpg"
+  },
+  {
+    "stationId": "hancheng-lu",
+    "svgElementId": "汉城路",
+    "svgContainer": "Line_1",
+    "displayName": "汉城路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "path",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 956.19,
+      "y": 1107.0,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/hancheng-lu.jpg",
+    "sourceImageFile": "assets/source/image/1-汉城路.jpg"
+  },
+  {
+    "stationId": "laodong-lu",
+    "svgElementId": "劳动路",
+    "svgContainer": "Line_1",
+    "displayName": "劳动路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1096.94,
+      "y": 1107.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/laodong-lu.jpg",
+    "sourceImageFile": "assets/source/image/1-劳动路.jpg"
+  },
+  {
+    "stationId": "yuxiangmen",
+    "svgElementId": "玉祥门",
+    "svgContainer": "Line_1",
+    "displayName": "玉祥门",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1172.3,
+      "y": 1107.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/yuxiangmen.jpg",
+    "sourceImageFile": "assets/source/image/1-玉祥门.jpg"
+  },
+  {
+    "stationId": "sajin-qiao",
+    "svgElementId": "洒金桥",
+    "svgContainer": "Line_1",
+    "displayName": "洒金桥",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1247.65,
+      "y": 1107.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/sajin-qiao.jpg",
+    "sourceImageFile": "assets/source/image/1-洒金桥.jpg"
+  },
+  {
+    "stationId": "chaoyangmen",
+    "svgElementId": "朝阳门",
+    "svgContainer": "Line_1",
+    "displayName": "朝阳门",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1521.2,
+      "y": 1106.7,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/chaoyangmen.jpg",
+    "sourceImageFile": "assets/source/image/1-朝阳门.jpg"
+  },
+  {
+    "stationId": "kangfu-lu",
+    "svgElementId": "康复路",
+    "svgContainer": "Line_1",
+    "displayName": "康复路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1590.97,
+      "y": 1107.04,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/kangfu-lu.jpg",
+    "sourceImageFile": "assets/source/image/1-康复路.jpg"
+  },
+  {
+    "stationId": "changlepo",
+    "svgElementId": "长乐坡",
+    "svgContainer": "Line_1",
+    "displayName": "长乐坡",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1857.55,
+      "y": 1107.69,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/changlepo.jpg",
+    "sourceImageFile": "assets/source/image/1-长乐坡.jpg"
+  },
+  {
+    "stationId": "chanhe",
+    "svgElementId": "浐河",
+    "svgContainer": "Line_1",
+    "displayName": "浐河",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1926.01,
+      "y": 1107.04,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/chanhe.jpg",
+    "sourceImageFile": "assets/source/image/1-浐河.jpg"
+  },
+  {
+    "stationId": "banpo",
+    "svgElementId": "半坡",
+    "svgContainer": "Line_1",
+    "displayName": "半坡",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-1"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1994.47,
+      "y": 1106.96,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/banpo.jpg",
+    "sourceImageFile": "assets/source/image/1-半坡.jpg"
+  },
+  {
+    "stationId": "baoshuiqu",
+    "svgElementId": "保税区",
+    "svgContainer": "Line_3",
+    "displayName": "保税区",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-3"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1921.9,
+      "y": 370.08,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/baoshuiqu.jpg",
+    "sourceImageFile": "assets/source/image/3-保税区.jpg"
+  },
+  {
+    "stationId": "xinzhu",
+    "svgElementId": "新筑",
+    "svgContainer": "Line_3",
+    "displayName": "新筑",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-3"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1922.01,
+      "y": 437.25,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xinzhu.jpg",
+    "sourceImageFile": "assets/source/image/3-新筑.jpg"
+  },
+  {
+    "stationId": "wuzhuang",
+    "svgElementId": "务庄",
+    "svgContainer": "Line_3",
+    "displayName": "务庄",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-3"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1922.01,
+      "y": 641.18,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/wuzhuang.jpg",
+    "sourceImageFile": "assets/source/image/3-务庄.jpg"
+  },
+  {
+    "stationId": "international-port-area",
+    "svgElementId": "国际港务区",
+    "svgContainer": "Line_3",
+    "displayName": "国际港务区",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-3"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1922.01,
+      "y": 573.21,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/international-port-area.jpg",
+    "sourceImageFile": "assets/source/image/3-国际港务区.jpg"
+  },
+  {
+    "stationId": "xianghuwan",
+    "svgElementId": "香湖湾",
+    "svgContainer": "Line_3",
+    "displayName": "香湖湾",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-3"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1922.01,
+      "y": 709.16,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xianghuwan.jpg",
+    "sourceImageFile": "assets/source/image/3-香湖湾.jpg"
+  },
+  {
+    "stationId": "chanba-center",
+    "svgElementId": "浐灞中心",
+    "svgContainer": "Line_3",
+    "displayName": "浐灞中心",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-3"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1922.14,
+      "y": 777.14,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/chanba-center.jpg",
+    "sourceImageFile": "assets/source/image/3-浐灞中心.jpg"
+  },
+  {
+    "stationId": "taohuatan",
+    "svgElementId": "桃花潭",
+    "svgContainer": "Line_3",
+    "displayName": "桃花潭",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-3"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1859.68,
+      "y": 850.7,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/taohuatan.jpg",
+    "sourceImageFile": "assets/source/image/3-桃花潭.jpg"
+  },
+  {
+    "stationId": "xinjiamiao",
+    "svgElementId": "辛家庙",
+    "svgContainer": "Line_3",
+    "displayName": "辛家庙",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-3"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1649.76,
+      "y": 891.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xinjiamiao.jpg",
+    "sourceImageFile": "assets/source/image/3-辛家庙.jpg"
+  },
+  {
+    "stationId": "shijiajie",
+    "svgElementId": "石家街",
+    "svgContainer": "Line_3",
+    "displayName": "石家街",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-3"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1649.76,
+      "y": 966.51,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/shijiajie.jpg",
+    "sourceImageFile": "assets/source/image/3-石家街.jpg"
+  },
+  {
+    "stationId": "hujiamiao",
+    "svgElementId": "胡家庙",
+    "svgContainer": "Line_3",
+    "displayName": "胡家庙",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-3"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1649.76,
+      "y": 1040.86,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/hujiamiao.jpg",
+    "sourceImageFile": "assets/source/image/3-胡家庙.jpg"
+  },
+  {
+    "stationId": "changle-park",
+    "svgElementId": "长乐公园",
+    "svgContainer": "Line_3",
+    "displayName": "长乐公园",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-3"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1649.76,
+      "y": 1175.79,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/changle-park.jpg",
+    "sourceImageFile": "assets/source/image/3-长乐公园.jpg"
+  },
+  {
+    "stationId": "yanxingmen",
+    "svgElementId": "延兴门",
+    "svgContainer": "Line_3",
+    "displayName": "延兴门",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-3"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1649.76,
+      "y": 1326.22,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/yanxingmen.jpg",
+    "sourceImageFile": "assets/source/image/3-延兴门.jpg"
+  },
+  {
+    "stationId": "beichitou",
+    "svgElementId": "北池头",
+    "svgContainer": "Line_3",
+    "displayName": "北池头",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-3"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1531.86,
+      "y": 1458.16,
+      "width": 33.97,
+      "height": 33.97
+    },
+    "imagePath": "/emblems/beichitou.jpg",
+    "sourceImageFile": "assets/source/image/3-北池头.jpg"
+  },
+  {
+    "stationId": "jixiangcun",
+    "svgElementId": "吉祥村",
+    "svgContainer": "Line_3",
+    "displayName": "吉祥村",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-3"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1248.68,
+      "y": 1459.05,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/jixiangcun.jpg",
+    "sourceImageFile": "assets/source/image/3-吉祥村.jpg"
+  },
+  {
+    "stationId": "taibai-south-lu",
+    "svgElementId": "太白南路",
+    "svgContainer": "Line_3",
+    "displayName": "太白南路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-3"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1173.34,
+      "y": 1458.94,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/taibai-south-lu.jpg",
+    "sourceImageFile": "assets/source/image/3-太白南路.jpg"
+  },
+  {
+    "stationId": "zhangba-north-lu",
+    "svgElementId": "丈八北路",
+    "svgContainer": "Line_3",
+    "displayName": "丈八北路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-3"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 945.65,
+      "y": 1376.14,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/zhangba-north-lu.jpg",
+    "sourceImageFile": "assets/source/image/3-丈八北路.jpg"
+  },
+  {
+    "stationId": "yuanding-lu",
+    "svgElementId": "元鼎路",
+    "svgContainer": "Line_4",
+    "displayName": "元鼎路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1163.84,
+      "y": 546.08,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/yuanding-lu.jpg",
+    "sourceImageFile": "assets/source/image/4-元鼎路.jpg"
+  },
+  {
+    "stationId": "fengcheng-12-lu",
+    "svgElementId": "凤城十二路",
+    "svgContainer": "Line_4",
+    "displayName": "凤城十二路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1163.84,
+      "y": 597.33,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/fengcheng-12-lu.jpg",
+    "sourceImageFile": "assets/source/image/4-凤城十二路.jpg"
+  },
+  {
+    "stationId": "fengcheng-9-lu",
+    "svgElementId": "凤城九路",
+    "svgContainer": "Line_4",
+    "displayName": "凤城九路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1163.84,
+      "y": 647.74,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/fengcheng-9-lu.jpg",
+    "sourceImageFile": "assets/source/image/4-凤城九路.jpg"
+  },
+  {
+    "stationId": "wenjing-lu",
+    "svgElementId": "文景路",
+    "svgContainer": "Line_4",
+    "displayName": "文景路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1240.81,
+      "y": 683.67,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/wenjing-lu.jpg",
+    "sourceImageFile": "assets/source/image/4-文景路.jpg"
+  },
+  {
+    "stationId": "city-tcm-hospital",
+    "svgElementId": "市中医医院",
+    "svgContainer": "Line_4",
+    "displayName": "市中医医院",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1429.21,
+      "y": 683.67,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/city-tcm-hospital.jpg",
+    "sourceImageFile": "assets/source/image/4-市中医医院.jpg"
+  },
+  {
+    "stationId": "changqing-lu",
+    "svgElementId": "常青路",
+    "svgContainer": "Line_4",
+    "displayName": "常青路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1491.83,
+      "y": 719.15,
+      "width": 28.35,
+      "height": 28.35
+    },
+    "imagePath": "/emblems/changqing-lu.jpg",
+    "sourceImageFile": "assets/source/image/4-常青路.jpg"
+  },
+  {
+    "stationId": "baihuacun",
+    "svgElementId": "百花村",
+    "svgContainer": "Line_4",
+    "displayName": "百花村",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1491.83,
+      "y": 767.38,
+      "width": 28.35,
+      "height": 28.35
+    },
+    "imagePath": "/emblems/baihuacun.jpg",
+    "sourceImageFile": "assets/source/image/4-百花村.jpg"
+  },
+  {
+    "stationId": "daminggong-north",
+    "svgElementId": "大明宫北",
+    "svgContainer": "Line_4",
+    "displayName": "大明宫北",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1491.83,
+      "y": 878.68,
+      "width": 28.35,
+      "height": 28.35
+    },
+    "imagePath": "/emblems/daminggong-north.jpg",
+    "sourceImageFile": "assets/source/image/4-大明宫北.jpg"
+  },
+  {
+    "stationId": "daminggong",
+    "svgElementId": "大明宫",
+    "svgContainer": "Line_4",
+    "displayName": "大明宫",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1491.83,
+      "y": 931.91,
+      "width": 28.35,
+      "height": 28.35
+    },
+    "imagePath": "/emblems/daminggong.jpg",
+    "sourceImageFile": "assets/source/image/4-大明宫.jpg"
+  },
+  {
+    "stationId": "hanyuan-hall",
+    "svgElementId": "含元殿",
+    "svgContainer": "Line_4",
+    "displayName": "含元殿",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1491.83,
+      "y": 985.14,
+      "width": 28.35,
+      "height": 28.35
+    },
+    "imagePath": "/emblems/hanyuan-hall.jpg",
+    "sourceImageFile": "assets/source/image/4-含元殿.jpg"
+  },
+  {
+    "stationId": "xian-railway-station",
+    "svgElementId": "西安站-2",
+    "svgContainer": "Line_4",
+    "displayName": "西安站",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1468.76,
+      "y": 1041.98,
+      "width": 28.35,
+      "height": 28.35
+    },
+    "imagePath": "/emblems/xian-railway-station.jpg",
+    "sourceImageFile": "assets/source/image/4-西安站.jpg"
+  },
+  {
+    "stationId": "hepingmen",
+    "svgElementId": "和平门",
+    "svgContainer": "Line_4",
+    "displayName": "和平门",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1433.74,
+      "y": 1261.79,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/hepingmen.jpg",
+    "sourceImageFile": "assets/source/image/4-和平门.jpg"
+  },
+  {
+    "stationId": "xust",
+    "svgElementId": "西安科技大学",
+    "svgContainer": "Line_4",
+    "displayName": "西安科技大学",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1433.58,
+      "y": 1395.85,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xust.jpg",
+    "sourceImageFile": "assets/source/image/4-西安科技大学.jpg"
+  },
+  {
+    "stationId": "tang-paradise",
+    "svgElementId": "大唐芙蓉园",
+    "svgContainer": "Line_4",
+    "displayName": "大唐芙蓉园",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1475.13,
+      "y": 1524.93,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/tang-paradise.jpg",
+    "sourceImageFile": "assets/source/image/4-大唐芙蓉园.jpg"
+  },
+  {
+    "stationId": "jinhutuo",
+    "svgElementId": "金滹沱",
+    "svgContainer": "Line_4",
+    "displayName": "金滹沱",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1512.16,
+      "y": 1646.45,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/jinhutuo.jpg",
+    "sourceImageFile": "assets/source/image/4-金滹沱.jpg"
+  },
+  {
+    "stationId": "hangtian-avenue",
+    "svgElementId": "航天大道",
+    "svgContainer": "Line_4",
+    "displayName": "航天大道",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1511.21,
+      "y": 1700.73,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/hangtian-avenue.jpg",
+    "sourceImageFile": "assets/source/image/4-航天大道.jpg"
+  },
+  {
+    "stationId": "feitian-lu",
+    "svgElementId": "飞天路",
+    "svgContainer": "Line_4",
+    "displayName": "飞天路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1511.14,
+      "y": 1755.0,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/feitian-lu.jpg",
+    "sourceImageFile": "assets/source/image/4-飞天路.jpg"
+  },
+  {
+    "stationId": "shenzhou-avenue",
+    "svgElementId": "神舟大道",
+    "svgContainer": "Line_4",
+    "displayName": "神舟大道",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1607.04,
+      "y": 1905.73,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/shenzhou-avenue.jpg",
+    "sourceImageFile": "assets/source/image/4-神舟大道.jpg"
+  },
+  {
+    "stationId": "hangtian-east-lu",
+    "svgElementId": "航天东路",
+    "svgContainer": "Line_4",
+    "displayName": "航天东路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1677.44,
+      "y": 1906.58,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/hangtian-east-lu.jpg",
+    "sourceImageFile": "assets/source/image/4-航天东路.jpg"
+  },
+  {
+    "stationId": "hangtian-new-town",
+    "svgElementId": "航天新城",
+    "svgContainer": "Line_4",
+    "displayName": "航天新城",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-4"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1746.12,
+      "y": 1906.58,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/hangtian-new-town.jpg",
+    "sourceImageFile": "assets/source/image/4-航天新城.jpg"
+  },
+  {
+    "stationId": "airport-west-t1-t2-t3",
+    "svgElementId": "机场西_T1_T2_T3_",
+    "svgContainer": "Line_14",
+    "displayName": "机场西（T1、T2、T3）",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-14"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 500.89,
+      "y": 164.8,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/airport-west-t1-t2-t3.jpg",
+    "sourceImageFile": "assets/source/image/14-机场西（T1、T2、T3）.jpg"
+  },
+  {
+    "stationId": "airport-t5",
+    "svgElementId": "机场_T5_",
+    "svgContainer": "Line_14",
+    "displayName": "机场（T5）",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-14"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 635.68,
+      "y": 192.69,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/airport-t5.jpg",
+    "sourceImageFile": "assets/source/image/14-机场（T5）.jpg"
+  },
+  {
+    "stationId": "konggang-new-city",
+    "svgElementId": "空港新城",
+    "svgContainer": "Line_14",
+    "displayName": "空港新城",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-14"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 678.47,
+      "y": 235.58,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/konggang-new-city.jpg",
+    "sourceImageFile": "assets/source/image/14-空港新城.jpg"
+  },
+  {
+    "stationId": "art-center",
+    "svgElementId": "艺术中心",
+    "svgContainer": "Line_14",
+    "displayName": "艺术中心",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-14"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 720.44,
+      "y": 277.36,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/art-center.jpg",
+    "sourceImageFile": "assets/source/image/14-艺术中心.jpg"
+  },
+  {
+    "stationId": "baiqizhai",
+    "svgElementId": "摆旗寨",
+    "svgContainer": "Line_14",
+    "displayName": "摆旗寨",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-14"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 762.23,
+      "y": 318.92,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/baiqizhai.jpg",
+    "sourceImageFile": "assets/source/image/14-摆旗寨.jpg"
+  },
+  {
+    "stationId": "changling",
+    "svgElementId": "长陵",
+    "svgContainer": "Line_14",
+    "displayName": "长陵",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-14"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 883.13,
+      "y": 357.59,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/changling.jpg",
+    "sourceImageFile": "assets/source/image/14-长陵.jpg"
+  },
+  {
+    "stationId": "qinhan-new-city",
+    "svgElementId": "秦汉新城",
+    "svgContainer": "Line_14",
+    "displayName": "秦汉新城",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-14"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 980.78,
+      "y": 357.59,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/qinhan-new-city.jpg",
+    "sourceImageFile": "assets/source/image/14-秦汉新城.jpg"
+  },
+  {
+    "stationId": "qingong",
+    "svgElementId": "秦宫",
+    "svgContainer": "Line_14",
+    "displayName": "秦宫",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-14"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 1078.44,
+      "y": 357.59,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/qingong.jpg",
+    "sourceImageFile": "assets/source/image/14-秦宫.jpg"
+  },
+  {
+    "stationId": "weihe-south",
+    "svgElementId": "渭河南",
+    "svgContainer": "Line_14",
+    "displayName": "渭河南",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-14"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1163.36,
+      "y": 426.66,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/weihe-south.jpg",
+    "sourceImageFile": "assets/source/image/14-渭河南.jpg"
+  },
+  {
+    "stationId": "wenjingshan-park",
+    "svgElementId": "文景山公园",
+    "svgContainer": "Line_14",
+    "displayName": "文景山公园",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-14"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1472.98,
+      "y": 505.23,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/wenjingshan-park.jpg",
+    "sourceImageFile": "assets/source/image/14-文景山公园.jpg"
+  },
+  {
+    "stationId": "beichen",
+    "svgElementId": "北辰",
+    "svgContainer": "Line_14",
+    "displayName": "北辰",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-14"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1703.81,
+      "y": 505.23,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/beichen.jpg",
+    "sourceImageFile": "assets/source/image/14-北辰.jpg"
+  },
+  {
+    "stationId": "olympic-sports-center",
+    "svgElementId": "奥体中心",
+    "svgContainer": "Line_14",
+    "displayName": "奥体中心",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-14"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1813.35,
+      "y": 505.23,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/olympic-sports-center.jpg",
+    "sourceImageFile": "assets/source/image/14-奥体中心.jpg"
+  },
+  {
+    "stationId": "xinsi",
+    "svgElementId": "新寺",
+    "svgContainer": "Line_14",
+    "displayName": "新寺",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-14"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 2006.05,
+      "y": 505.23,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xinsi.jpg",
+    "sourceImageFile": "assets/source/image/14-新寺.jpg"
+  },
+  {
+    "stationId": "gangwu-avenue",
+    "svgElementId": "港务大道",
+    "svgContainer": "Line_14",
+    "displayName": "港务大道",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-14"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 2079.81,
+      "y": 505.23,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/gangwu-avenue.jpg",
+    "sourceImageFile": "assets/source/image/14-港务大道.jpg"
+  },
+  {
+    "stationId": "heshao",
+    "svgElementId": "贺韶",
+    "svgContainer": "Line_14",
+    "displayName": "贺韶",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-14"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 2153.56,
+      "y": 505.23,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/heshao.jpg",
+    "sourceImageFile": "assets/source/image/14-贺韶.jpg"
+  },
+  {
+    "stationId": "chuangxingang",
+    "svgElementId": "创新港",
+    "svgContainer": "Line_5",
+    "displayName": "创新港",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 65.54,
+      "y": 1335.75,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/chuangxingang.jpg",
+    "sourceImageFile": "assets/source/image/5-创新港.jpg"
+  },
+  {
+    "stationId": "chuangxingang-east",
+    "svgElementId": "创新港东",
+    "svgContainer": "Line_5",
+    "displayName": "创新港东",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 113.41,
+      "y": 1278.33,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/chuangxingang-east.jpg",
+    "sourceImageFile": "assets/source/image/5-创新港东.jpg"
+  },
+  {
+    "stationId": "aoxiang-town",
+    "svgElementId": "翱翔小镇",
+    "svgContainer": "Line_5",
+    "displayName": "翱翔小镇",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 162.31,
+      "y": 1236.13,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/aoxiang-town.jpg",
+    "sourceImageFile": "assets/source/image/5-翱翔小镇.jpg"
+  },
+  {
+    "stationId": "diaotai",
+    "svgElementId": "钓台",
+    "svgContainer": "Line_5",
+    "displayName": "钓台",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 220.72,
+      "y": 1236.13,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/diaotai.jpg",
+    "sourceImageFile": "assets/source/image/5-钓台.jpg"
+  },
+  {
+    "stationId": "fengxi-cultural-park",
+    "svgElementId": "沣西文化公园",
+    "svgContainer": "Line_5",
+    "displayName": "沣西文化公园",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 279.14,
+      "y": 1236.13,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/fengxi-cultural-park.jpg",
+    "sourceImageFile": "assets/source/image/5-沣西文化公园.jpg"
+  },
+  {
+    "stationId": "dongmafang",
+    "svgElementId": "东马坊",
+    "svgContainer": "Line_5",
+    "displayName": "东马坊",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 319.17,
+      "y": 1278.33,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/dongmafang.jpg",
+    "sourceImageFile": "assets/source/image/5-东马坊.jpg"
+  },
+  {
+    "stationId": "gaoqiao",
+    "svgElementId": "高桥",
+    "svgContainer": "Line_5",
+    "displayName": "高桥",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 357.78,
+      "y": 1335.9,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/gaoqiao.jpg",
+    "sourceImageFile": "assets/source/image/5-高桥.jpg"
+  },
+  {
+    "stationId": "wenjiaoyuan",
+    "svgElementId": "文教园",
+    "svgContainer": "Line_5",
+    "displayName": "文教园",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 411.33,
+      "y": 1335.9,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/wenjiaoyuan.jpg",
+    "sourceImageFile": "assets/source/image/5-文教园.jpg"
+  },
+  {
+    "stationId": "haojing",
+    "svgElementId": "镐京",
+    "svgContainer": "Line_5",
+    "displayName": "镐京",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 542.48,
+      "y": 1335.9,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/haojing.jpg",
+    "sourceImageFile": "assets/source/image/5-镐京.jpg"
+  },
+  {
+    "stationId": "fuxing-avenue-south",
+    "svgElementId": "复兴大道南",
+    "svgContainer": "Line_5",
+    "displayName": "复兴大道南",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 600.24,
+      "y": 1335.9,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/fuxing-avenue-south.jpg",
+    "sourceImageFile": "assets/source/image/5-复兴大道南.jpg"
+  },
+  {
+    "stationId": "doumen",
+    "svgElementId": "斗门",
+    "svgContainer": "Line_5",
+    "displayName": "斗门",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 658.0,
+      "y": 1335.9,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/doumen.jpg",
+    "sourceImageFile": "assets/source/image/5-斗门.jpg"
+  },
+  {
+    "stationId": "wangsi",
+    "svgElementId": "王寺",
+    "svgContainer": "Line_5",
+    "displayName": "王寺",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 710.68,
+      "y": 1335.9,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/wangsi.jpg",
+    "sourceImageFile": "assets/source/image/5-王寺.jpg"
+  },
+  {
+    "stationId": "shiqiao-overpass",
+    "svgElementId": "石桥立交",
+    "svgContainer": "Line_5",
+    "displayName": "石桥立交",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 835.21,
+      "y": 1278.99,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/shiqiao-overpass.jpg",
+    "sourceImageFile": "assets/source/image/5-石桥立交.jpg"
+  },
+  {
+    "stationId": "xiyaotou",
+    "svgElementId": "西窑头",
+    "svgContainer": "Line_5",
+    "displayName": "西窑头",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 890.63,
+      "y": 1278.99,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xiyaotou.jpg",
+    "sourceImageFile": "assets/source/image/5-西窑头.jpg"
+  },
+  {
+    "stationId": "hancheng-south-lu",
+    "svgElementId": "汉城南路",
+    "svgContainer": "Line_5",
+    "displayName": "汉城南路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 946.23,
+      "y": 1278.99,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/hancheng-south-lu.jpg",
+    "sourceImageFile": "assets/source/image/5-汉城南路.jpg"
+  },
+  {
+    "stationId": "fengqing-park",
+    "svgElementId": "丰庆公园",
+    "svgContainer": "Line_5",
+    "displayName": "丰庆公园",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1077.88,
+      "y": 1307.72,
+      "width": 28.35,
+      "height": 28.35
+    },
+    "imagePath": "/emblems/fengqing-park.jpg",
+    "sourceImageFile": "assets/source/image/5-丰庆公园.jpg"
+  },
+  {
+    "stationId": "bianjiacun",
+    "svgElementId": "边家村",
+    "svgContainer": "Line_5",
+    "displayName": "边家村",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1195.71,
+      "y": 1326.36,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/bianjiacun.jpg",
+    "sourceImageFile": "assets/source/image/5-边家村.jpg"
+  },
+  {
+    "stationId": "provincial-hospital-huangyancun",
+    "svgElementId": "省人民医院·黄雁村",
+    "svgContainer": "Line_5",
+    "displayName": "省人民医院·黄雁村",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1260.35,
+      "y": 1326.22,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/provincial-hospital-huangyancun.jpg",
+    "sourceImageFile": "assets/source/image/5-省人民医院·黄雁村.jpg"
+  },
+  {
+    "stationId": "wenyi-lu",
+    "svgElementId": "文艺路",
+    "svgContainer": "Line_5",
+    "displayName": "文艺路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1381.86,
+      "y": 1329.56,
+      "width": 28.35,
+      "height": 28.35
+    },
+    "imagePath": "/emblems/wenyi-lu.jpg",
+    "sourceImageFile": "assets/source/image/5-文艺路.jpg"
+  },
+  {
+    "stationId": "taiyi-lu",
+    "svgElementId": "太乙路",
+    "svgContainer": "Line_5",
+    "displayName": "太乙路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1505.53,
+      "y": 1329.34,
+      "width": 28.35,
+      "height": 28.35
+    },
+    "imagePath": "/emblems/taiyi-lu.jpg",
+    "sourceImageFile": "assets/source/image/5-太乙路.jpg"
+  },
+  {
+    "stationId": "yanxiang-lu-north",
+    "svgElementId": "雁翔路北口",
+    "svgContainer": "Line_5",
+    "displayName": "雁翔路北口",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1566.83,
+      "y": 1388.11,
+      "width": 28.35,
+      "height": 28.35
+    },
+    "imagePath": "/emblems/yanxiang-lu-north.jpg",
+    "sourceImageFile": "assets/source/image/5-雁翔路北口.jpg"
+  },
+  {
+    "stationId": "xaut-qujiang-campus",
+    "svgElementId": "理工大曲江校区",
+    "svgContainer": "Line_5",
+    "displayName": "理工大曲江校区",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1683.5,
+      "y": 1458.9,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xaut-qujiang-campus.jpg",
+    "sourceImageFile": "assets/source/image/5-理工大曲江校区.jpg"
+  },
+  {
+    "stationId": "huangqutou",
+    "svgElementId": "黄渠头",
+    "svgContainer": "Line_5",
+    "displayName": "黄渠头",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1747.25,
+      "y": 1458.27,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/huangqutou.jpg",
+    "sourceImageFile": "assets/source/image/5-黄渠头.jpg"
+  },
+  {
+    "stationId": "yuedengge",
+    "svgElementId": "月登阁",
+    "svgContainer": "Line_5",
+    "displayName": "月登阁",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1901.91,
+      "y": 1458.9,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/yuedengge.jpg",
+    "sourceImageFile": "assets/source/image/5-月登阁.jpg"
+  },
+  {
+    "stationId": "yanminghu",
+    "svgElementId": "雁鸣湖",
+    "svgContainer": "Line_5",
+    "displayName": "雁鸣湖",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1968.17,
+      "y": 1458.9,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/yanminghu.jpg",
+    "sourceImageFile": "assets/source/image/5-雁鸣湖.jpg"
+  },
+  {
+    "stationId": "xian-east",
+    "svgElementId": "西安东站-2",
+    "svgContainer": "Line_5",
+    "displayName": "西安东站",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-5"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 2026.23,
+      "y": 1592.18,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xian-east.jpg",
+    "sourceImageFile": "assets/source/image/5-西安东站.jpg"
+  },
+  {
+    "stationId": "xian-south",
+    "svgElementId": "西安南站",
+    "svgContainer": "Line_6",
+    "displayName": "西安南站",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 546.59,
+      "y": 2002.13,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xian-south.jpg",
+    "sourceImageFile": "assets/source/image/6-西安南站.jpg"
+  },
+  {
+    "stationId": "xidian-south-future-eye",
+    "svgElementId": "西电科大南校区·未来之瞳",
+    "svgContainer": "Line_6",
+    "displayName": "西电科大南校区·未来之瞳",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 652.08,
+      "y": 1968.83,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xidian-south-future-eye.jpg",
+    "sourceImageFile": "assets/source/image/6-西电科大南校区·未来之瞳.jpg"
+  },
+  {
+    "stationId": "xian-intl-medical-center",
+    "svgElementId": "西安国际医学中心",
+    "svgContainer": "Line_6",
+    "displayName": "西安国际医学中心",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 695.99,
+      "y": 1922.0,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xian-intl-medical-center.jpg",
+    "sourceImageFile": "assets/source/image/6-西安国际医学中心.jpg"
+  },
+  {
+    "stationId": "rencun",
+    "svgElementId": "仁村",
+    "svgContainer": "Line_6",
+    "displayName": "仁村",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 740.13,
+      "y": 1875.49,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/rencun.jpg",
+    "sourceImageFile": "assets/source/image/6-仁村.jpg"
+  },
+  {
+    "stationId": "xibu-avenue-xitai-lu",
+    "svgElementId": "西部大道_西太路口_",
+    "svgContainer": "Line_6",
+    "displayName": "西部大道（西太路口）",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 765.94,
+      "y": 1734.21,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xibu-avenue-xitai-lu.jpg",
+    "sourceImageFile": "assets/source/image/6-西部大道（西太路口）.jpg"
+  },
+  {
+    "stationId": "zaozitai",
+    "svgElementId": "造字台",
+    "svgContainer": "Line_6",
+    "displayName": "造字台",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 765.94,
+      "y": 1679.6,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/zaozitai.jpg",
+    "sourceImageFile": "assets/source/image/6-造字台.jpg"
+  },
+  {
+    "stationId": "zhangba-6-lu",
+    "svgElementId": "丈八六路",
+    "svgContainer": "Line_6",
+    "displayName": "丈八六路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 817.5,
+      "y": 1628.89,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/zhangba-6-lu.jpg",
+    "sourceImageFile": "assets/source/image/6-丈八六路.jpg"
+  },
+  {
+    "stationId": "zhangba-1-lu",
+    "svgElementId": "丈八一路",
+    "svgContainer": "Line_6",
+    "displayName": "丈八一路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 968.89,
+      "y": 1628.89,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/zhangba-1-lu.jpg",
+    "sourceImageFile": "assets/source/image/6-丈八一路.jpg"
+  },
+  {
+    "stationId": "mutasi",
+    "svgElementId": "木塔寺",
+    "svgContainer": "Line_6",
+    "displayName": "木塔寺",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1051.72,
+      "y": 1543.72,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/mutasi.jpg",
+    "sourceImageFile": "assets/source/image/6-木塔寺.jpg"
+  },
+  {
+    "stationId": "ganjiazhai",
+    "svgElementId": "甘家寨",
+    "svgContainer": "Line_6",
+    "displayName": "甘家寨",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1051.72,
+      "y": 1496.1,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/ganjiazhai.jpg",
+    "sourceImageFile": "assets/source/image/6-甘家寨.jpg"
+  },
+  {
+    "stationId": "datang-xishi",
+    "svgElementId": "大唐西市",
+    "svgContainer": "Line_6",
+    "displayName": "大唐西市",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1132.87,
+      "y": 1255.59,
+      "width": 28.35,
+      "height": 28.35
+    },
+    "imagePath": "/emblems/datang-xishi.jpg",
+    "sourceImageFile": "assets/source/image/6-大唐西市.jpg"
+  },
+  {
+    "stationId": "andingmen",
+    "svgElementId": "安定门",
+    "svgContainer": "Line_6",
+    "displayName": "安定门",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1163.95,
+      "y": 1195.03,
+      "width": 30.92,
+      "height": 30.92
+    },
+    "imagePath": "/emblems/andingmen.jpg",
+    "sourceImageFile": "assets/source/image/6-安定门.jpg"
+  },
+  {
+    "stationId": "qiaozikou",
+    "svgElementId": "桥梓口",
+    "svgContainer": "Line_6",
+    "displayName": "桥梓口",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1219.03,
+      "y": 1195.05,
+      "width": 30.92,
+      "height": 30.92
+    },
+    "imagePath": "/emblems/qiaozikou.jpg",
+    "sourceImageFile": "assets/source/image/6-桥梓口.jpg"
+  },
+  {
+    "stationId": "guangji-jie",
+    "svgElementId": "广济街",
+    "svgContainer": "Line_6",
+    "displayName": "广济街",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1274.1,
+      "y": 1195.3,
+      "width": 30.92,
+      "height": 30.92
+    },
+    "imagePath": "/emblems/guangji-jie.jpg",
+    "sourceImageFile": "assets/source/image/6-广济街.jpg"
+  },
+  {
+    "stationId": "changlemen",
+    "svgElementId": "长乐门",
+    "svgContainer": "Line_6",
+    "displayName": "长乐门",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1521.2,
+      "y": 1217.68,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/changlemen.jpg",
+    "sourceImageFile": "assets/source/image/6-长乐门.jpg"
+  },
+  {
+    "stationId": "xjtu-xingqinggong",
+    "svgElementId": "交通大学·兴庆宫",
+    "svgContainer": "Line_6",
+    "displayName": "交通大学·兴庆宫",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1590.97,
+      "y": 1241.99,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xjtu-xingqinggong.jpg",
+    "sourceImageFile": "assets/source/image/6-交通大学·兴庆宫.jpg"
+  },
+  {
+    "stationId": "gongyuan-south-lu",
+    "svgElementId": "公园南路",
+    "svgContainer": "Line_6",
+    "displayName": "公园南路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1711.53,
+      "y": 1244.71,
+      "width": 28.35,
+      "height": 28.35
+    },
+    "imagePath": "/emblems/gongyuan-south-lu.jpg",
+    "sourceImageFile": "assets/source/image/6-公园南路.jpg"
+  },
+  {
+    "stationId": "satellite-control-center",
+    "svgElementId": "卫星测控中心",
+    "svgContainer": "Line_6",
+    "displayName": "卫星测控中心",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1869.99,
+      "y": 1242.13,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/satellite-control-center.jpg",
+    "sourceImageFile": "assets/source/image/6-卫星测控中心.jpg"
+  },
+  {
+    "stationId": "tianjiawan",
+    "svgElementId": "田家湾",
+    "svgContainer": "Line_6",
+    "displayName": "田家湾",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1940.23,
+      "y": 1242.05,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/tianjiawan.jpg",
+    "sourceImageFile": "assets/source/image/6-田家湾.jpg"
+  },
+  {
+    "stationId": "mujiangwang",
+    "svgElementId": "穆将王",
+    "svgContainer": "Line_6",
+    "displayName": "穆将王",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 2010.47,
+      "y": 1242.05,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/mujiangwang.jpg",
+    "sourceImageFile": "assets/source/image/6-穆将王.jpg"
+  },
+  {
+    "stationId": "fang-6-lu",
+    "svgElementId": "纺六路",
+    "svgContainer": "Line_6",
+    "displayName": "纺六路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 2062.65,
+      "y": 1204.19,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/fang-6-lu.jpg",
+    "sourceImageFile": "assets/source/image/6-纺六路.jpg"
+  },
+  {
+    "stationId": "fang-2-lu",
+    "svgElementId": "纺二路",
+    "svgContainer": "Line_6",
+    "displayName": "纺二路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 2062.65,
+      "y": 1155.61,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/fang-2-lu.jpg",
+    "sourceImageFile": "assets/source/image/6-纺二路.jpg"
+  },
+  {
+    "stationId": "xiangwang",
+    "svgElementId": "香王",
+    "svgContainer": "Line_9",
+    "displayName": "香王",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-9"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2140.97,
+      "y": 1107.02,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xiangwang.jpg",
+    "sourceImageFile": "assets/source/image/9-香王.jpg"
+  },
+  {
+    "stationId": "baliu-2-lu",
+    "svgElementId": "灞柳二路",
+    "svgContainer": "Line_9",
+    "displayName": "灞柳二路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-9"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2220.66,
+      "y": 1082.72,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/baliu-2-lu.jpg",
+    "sourceImageFile": "assets/source/image/9-灞柳二路.jpg"
+  },
+  {
+    "stationId": "tianwang",
+    "svgElementId": "田王",
+    "svgContainer": "Line_9",
+    "displayName": "田王",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-9"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2245.11,
+      "y": 1019.72,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/tianwang.jpg",
+    "sourceImageFile": "assets/source/image/9-田王.jpg"
+  },
+  {
+    "stationId": "hongqing",
+    "svgElementId": "洪庆",
+    "svgContainer": "Line_9",
+    "displayName": "洪庆",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-9"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2245.11,
+      "y": 956.71,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/hongqing.jpg",
+    "sourceImageFile": "assets/source/image/9-洪庆.jpg"
+  },
+  {
+    "stationId": "zixia-3-lu",
+    "svgElementId": "紫霞三路",
+    "svgContainer": "Line_9",
+    "displayName": "紫霞三路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-9"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2275.27,
+      "y": 882.93,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/zixia-3-lu.jpg",
+    "sourceImageFile": "assets/source/image/9-紫霞三路.jpg"
+  },
+  {
+    "stationId": "fenghuangchi",
+    "svgElementId": "凤凰池",
+    "svgContainer": "Line_9",
+    "displayName": "凤凰池",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-9"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2324.77,
+      "y": 833.21,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/fenghuangchi.jpg",
+    "sourceImageFile": "assets/source/image/9-凤凰池.jpg"
+  },
+  {
+    "stationId": "yingwusi-park",
+    "svgElementId": "鹦鹉寺公园",
+    "svgContainer": "Line_9",
+    "displayName": "鹦鹉寺公园",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-9"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2373.67,
+      "y": 784.43,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/yingwusi-park.jpg",
+    "sourceImageFile": "assets/source/image/9-鹦鹉寺公园.jpg"
+  },
+  {
+    "stationId": "zhiyang-square",
+    "svgElementId": "芷阳广场",
+    "svgContainer": "Line_9",
+    "displayName": "芷阳广场",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-9"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2422.09,
+      "y": 736.77,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/zhiyang-square.jpg",
+    "sourceImageFile": "assets/source/image/9-芷阳广场.jpg"
+  },
+  {
+    "stationId": "xpu-xust-lintong",
+    "svgElementId": "西工程大·西科大_临潼校区_",
+    "svgContainer": "Line_9",
+    "displayName": "西工程大·西科大（临潼校区）",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-9"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2472.31,
+      "y": 686.64,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xpu-xust-lintong.jpg",
+    "sourceImageFile": "assets/source/image/9-西工程大·西科大（临潼校区）.jpg"
+  },
+  {
+    "stationId": "xihuayuan",
+    "svgElementId": "西花园",
+    "svgContainer": "Line_9",
+    "displayName": "西花园",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-9"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2581.74,
+      "y": 657.43,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xihuayuan.jpg",
+    "sourceImageFile": "assets/source/image/9-西花园.jpg"
+  },
+  {
+    "stationId": "huaqingchi",
+    "svgElementId": "华清池",
+    "svgContainer": "Line_9",
+    "displayName": "华清池",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-9"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2652.16,
+      "y": 657.43,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/huaqingchi.jpg",
+    "sourceImageFile": "assets/source/image/9-华清池.jpg"
+  },
+  {
+    "stationId": "dongsancha",
+    "svgElementId": "东三岔",
+    "svgContainer": "Line_9",
+    "displayName": "东三岔",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-9"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2708.93,
+      "y": 613.98,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/dongsancha.jpg",
+    "sourceImageFile": "assets/source/image/9-东三岔.jpg"
+  },
+  {
+    "stationId": "yinqiao-avenue",
+    "svgElementId": "银桥大道",
+    "svgContainer": "Line_9",
+    "displayName": "银桥大道",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-9"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2708.93,
+      "y": 559.61,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/yinqiao-avenue.jpg",
+    "sourceImageFile": "assets/source/image/9-银桥大道.jpg"
+  },
+  {
+    "stationId": "qinling-west",
+    "svgElementId": "秦陵西",
+    "svgContainer": "Line_9",
+    "displayName": "秦陵西",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-9"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2708.93,
+      "y": 505.23,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/qinling-west.jpg",
+    "sourceImageFile": "assets/source/image/9-秦陵西.jpg"
+  },
+  {
+    "stationId": "qinchuangyuan-center",
+    "svgElementId": "秦创原中心",
+    "svgContainer": "Line_16",
+    "displayName": "秦创原中心",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-16"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 604.84,
+      "y": 683.67,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/qinchuangyuan-center.jpg",
+    "sourceImageFile": "assets/source/image/16-秦创原中心.jpg"
+  },
+  {
+    "stationId": "xixian-building",
+    "svgElementId": "西咸大厦",
+    "svgContainer": "Line_16",
+    "displayName": "西咸大厦",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-16"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 604.84,
+      "y": 772.57,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xixian-building.jpg",
+    "sourceImageFile": "assets/source/image/16-西咸大厦.jpg"
+  },
+  {
+    "stationId": "fuxing-avenue-north",
+    "svgElementId": "复兴大道北",
+    "svgContainer": "Line_16",
+    "displayName": "复兴大道北",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-16"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 604.84,
+      "y": 954.94,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/fuxing-avenue-north.jpg",
+    "sourceImageFile": "assets/source/image/16-复兴大道北.jpg"
+  },
+  {
+    "stationId": "xian-intl-football-center",
+    "svgElementId": "西安国际足球中心",
+    "svgContainer": "Line_16",
+    "displayName": "西安国际足球中心",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-16"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 604.84,
+      "y": 1033.95,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xian-intl-football-center.jpg",
+    "sourceImageFile": "assets/source/image/16-西安国际足球中心.jpg"
+  },
+  {
+    "stationId": "xiliuying",
+    "svgElementId": "细柳营",
+    "svgContainer": "Line_16",
+    "displayName": "细柳营",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-16"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 604.84,
+      "y": 1112.95,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xiliuying.jpg",
+    "sourceImageFile": "assets/source/image/16-细柳营.jpg"
+  },
+  {
+    "stationId": "fengdong-city-square",
+    "svgElementId": "沣东城市广场",
+    "svgContainer": "Line_16",
+    "displayName": "沣东城市广场",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-16"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 604.84,
+      "y": 1191.98,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/fengdong-city-square.jpg",
+    "sourceImageFile": "assets/source/image/16-沣东城市广场.jpg"
+  },
+  {
+    "stationId": "shijingli",
+    "svgElementId": "诗经里",
+    "svgContainer": "Line_16",
+    "displayName": "诗经里",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-16"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 465.17,
+      "y": 1418.66,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/shijingli.jpg",
+    "sourceImageFile": "assets/source/image/16-诗经里.jpg"
+  },
+  {
+    "stationId": "shanmenkou",
+    "svgElementId": "山门口",
+    "svgContainer": "Line_8",
+    "displayName": "山门口",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1140.44,
+      "y": 1592.11,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/shanmenkou.jpg",
+    "sourceImageFile": "assets/source/image/8-山门口.jpg"
+  },
+  {
+    "stationId": "anhuamen",
+    "svgElementId": "安化门",
+    "svgContainer": "Line_8",
+    "displayName": "安化门",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1200.79,
+      "y": 1592.18,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/anhuamen.jpg",
+    "sourceImageFile": "assets/source/image/8-安化门.jpg"
+  },
+  {
+    "stationId": "dongyi-lu",
+    "svgElementId": "东仪路",
+    "svgContainer": "Line_8",
+    "displayName": "东仪路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1261.4,
+      "y": 1592.11,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/dongyi-lu.jpg",
+    "sourceImageFile": "assets/source/image/8-东仪路.jpg"
+  },
+  {
+    "stationId": "datang-everbright-city",
+    "svgElementId": "大唐不夜城",
+    "svgContainer": "Line_8",
+    "displayName": "大唐不夜城",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1417.63,
+      "y": 1592.18,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/datang-everbright-city.jpg",
+    "sourceImageFile": "assets/source/image/8-大唐不夜城.jpg"
+  },
+  {
+    "stationId": "hanyao",
+    "svgElementId": "寒窑",
+    "svgContainer": "Line_8",
+    "displayName": "寒窑",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1606.96,
+      "y": 1592.18,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/hanyao.jpg",
+    "sourceImageFile": "assets/source/image/8-寒窑.jpg"
+  },
+  {
+    "stationId": "xinkaimen",
+    "svgElementId": "新开门",
+    "svgContainer": "Line_8",
+    "displayName": "新开门",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1677.39,
+      "y": 1592.18,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xinkaimen.jpg",
+    "sourceImageFile": "assets/source/image/8-新开门.jpg"
+  },
+  {
+    "stationId": "miaojiazhai",
+    "svgElementId": "缪家寨",
+    "svgContainer": "Line_8",
+    "displayName": "缪家寨",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1746.06,
+      "y": 1592.18,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/miaojiazhai.jpg",
+    "sourceImageFile": "assets/source/image/8-缪家寨.jpg"
+  },
+  {
+    "stationId": "botanical-garden",
+    "svgElementId": "植物园",
+    "svgContainer": "Line_8",
+    "displayName": "植物园",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1809.77,
+      "y": 1528.42,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/botanical-garden.jpg",
+    "sourceImageFile": "assets/source/image/8-植物园.jpg"
+  },
+  {
+    "stationId": "east-dengjiapo",
+    "svgElementId": "东等驾坡",
+    "svgContainer": "Line_8",
+    "displayName": "东等驾坡",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1790.17,
+      "y": 1394.09,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/east-dengjiapo.jpg",
+    "sourceImageFile": "assets/source/image/8-东等驾坡.jpg"
+  },
+  {
+    "stationId": "west-dengjiapo",
+    "svgElementId": "西等驾坡",
+    "svgContainer": "Line_8",
+    "displayName": "西等驾坡",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1769.24,
+      "y": 1326.22,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/west-dengjiapo.jpg",
+    "sourceImageFile": "assets/source/image/8-西等驾坡.jpg"
+  },
+  {
+    "stationId": "hansenzhai",
+    "svgElementId": "韩森寨",
+    "svgContainer": "Line_8",
+    "displayName": "韩森寨",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1770.2,
+      "y": 1174.94,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/hansenzhai.jpg",
+    "sourceImageFile": "assets/source/image/8-韩森寨.jpg"
+  },
+  {
+    "stationId": "xingfu-belt-north",
+    "svgElementId": "幸福林带北",
+    "svgContainer": "Line_8",
+    "displayName": "幸福林带北",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1769.64,
+      "y": 1003.68,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xingfu-belt-north.jpg",
+    "sourceImageFile": "assets/source/image/8-幸福林带北.jpg"
+  },
+  {
+    "stationId": "mijiaya",
+    "svgElementId": "米家崖",
+    "svgContainer": "Line_8",
+    "displayName": "米家崖",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1769.64,
+      "y": 928.9,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/mijiaya.jpg",
+    "sourceImageFile": "assets/source/image/8-米家崖.jpg"
+  },
+  {
+    "stationId": "beichen-east-lu",
+    "svgElementId": "北辰东路",
+    "svgContainer": "Line_8",
+    "displayName": "北辰东路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1709.95,
+      "y": 816.61,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/beichen-east-lu.jpg",
+    "sourceImageFile": "assets/source/image/8-北辰东路.jpg"
+  },
+  {
+    "stationId": "third-hospital",
+    "svgElementId": "市第三医院",
+    "svgContainer": "Line_8",
+    "displayName": "市第三医院",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1429.21,
+      "y": 816.61,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/third-hospital.jpg",
+    "sourceImageFile": "assets/source/image/8-市第三医院.jpg"
+  },
+  {
+    "stationId": "bachengmen",
+    "svgElementId": "霸城门",
+    "svgContainer": "Line_8",
+    "displayName": "霸城门",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1240.81,
+      "y": 816.61,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/bachengmen.jpg",
+    "sourceImageFile": "assets/source/image/8-霸城门.jpg"
+  },
+  {
+    "stationId": "dafengge",
+    "svgElementId": "大风阁",
+    "svgContainer": "Line_8",
+    "displayName": "大风阁",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1189.47,
+      "y": 878.68,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/dafengge.jpg",
+    "sourceImageFile": "assets/source/image/8-大风阁.jpg"
+  },
+  {
+    "stationId": "hongmiaopo",
+    "svgElementId": "红庙坡",
+    "svgContainer": "Line_8",
+    "displayName": "红庙坡",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1189.47,
+      "y": 952.16,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/hongmiaopo.jpg",
+    "sourceImageFile": "assets/source/image/8-红庙坡.jpg"
+  },
+  {
+    "stationId": "jingyaomen",
+    "svgElementId": "景曜门",
+    "svgContainer": "Line_8",
+    "displayName": "景曜门",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1140.97,
+      "y": 998.95,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/jingyaomen.jpg",
+    "sourceImageFile": "assets/source/image/8-景曜门.jpg"
+  },
+  {
+    "stationId": "guanghuamen",
+    "svgElementId": "光化门",
+    "svgContainer": "Line_8",
+    "displayName": "光化门",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1062.84,
+      "y": 998.95,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/guanghuamen.jpg",
+    "sourceImageFile": "assets/source/image/8-光化门.jpg"
+  },
+  {
+    "stationId": "baijiakou",
+    "svgElementId": "白家口",
+    "svgContainer": "Line_8",
+    "displayName": "白家口",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1013.08,
+      "y": 1040.86,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/baijiakou.jpg",
+    "sourceImageFile": "assets/source/image/8-白家口.jpg"
+  },
+  {
+    "stationId": "tumen",
+    "svgElementId": "土门",
+    "svgContainer": "Line_8",
+    "displayName": "土门",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1013.08,
+      "y": 1191.93,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/tumen.jpg",
+    "sourceImageFile": "assets/source/image/8-土门.jpg"
+  },
+  {
+    "stationId": "keji-2-lu",
+    "svgElementId": "科技二路",
+    "svgContainer": "Line_8",
+    "displayName": "科技二路",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1013.52,
+      "y": 1459.08,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/keji-2-lu.jpg",
+    "sourceImageFile": "assets/source/image/8-科技二路.jpg"
+  },
+  {
+    "stationId": "mutasi-west",
+    "svgElementId": "木塔寺西",
+    "svgContainer": "Line_8",
+    "displayName": "木塔寺西",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-8"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1013.52,
+      "y": 1543.72,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/mutasi-west.jpg",
+    "sourceImageFile": "assets/source/image/8-木塔寺西.jpg"
+  },
+  {
+    "stationId": "zhaohui-square",
+    "svgElementId": "昭慧广场",
+    "svgContainer": "Line_10",
+    "displayName": "昭慧广场",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-10"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2283.79,
+      "y": 63.01,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/zhaohui-square.jpg",
+    "sourceImageFile": "assets/source/image/10-昭慧广场.jpg"
+  },
+  {
+    "stationId": "xingwang",
+    "svgElementId": "杏王",
+    "svgContainer": "Line_10",
+    "displayName": "杏王",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-10"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2200.17,
+      "y": 91.16,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xingwang.jpg",
+    "sourceImageFile": "assets/source/image/10-杏王.jpg"
+  },
+  {
+    "stationId": "luyuan-avenue",
+    "svgElementId": "鹿苑大道",
+    "svgContainer": "Line_10",
+    "displayName": "鹿苑大道",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-10"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2134.19,
+      "y": 91.16,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/luyuan-avenue.jpg",
+    "sourceImageFile": "assets/source/image/10-鹿苑大道.jpg"
+  },
+  {
+    "stationId": "yuchu",
+    "svgElementId": "榆楚",
+    "svgContainer": "Line_10",
+    "displayName": "榆楚",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-10"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2068.21,
+      "y": 92.01,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/yuchu.jpg",
+    "sourceImageFile": "assets/source/image/10-榆楚.jpg"
+  },
+  {
+    "stationId": "chonghuang",
+    "svgElementId": "崇皇",
+    "svgContainer": "Line_10",
+    "displayName": "崇皇",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-10"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2002.24,
+      "y": 92.01,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/chonghuang.jpg",
+    "sourceImageFile": "assets/source/image/10-崇皇.jpg"
+  },
+  {
+    "stationId": "junzhuang",
+    "svgElementId": "军庄",
+    "svgContainer": "Line_10",
+    "displayName": "军庄",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-10"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 1922.01,
+      "y": 140.16,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/junzhuang.jpg",
+    "sourceImageFile": "assets/source/image/10-军庄.jpg"
+  },
+  {
+    "stationId": "yangguanzhai",
+    "svgElementId": "杨官寨",
+    "svgContainer": "Line_10",
+    "displayName": "杨官寨",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-10"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 1922.01,
+      "y": 204.92,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/yangguanzhai.jpg",
+    "sourceImageFile": "assets/source/image/10-杨官寨.jpg"
+  },
+  {
+    "stationId": "jingwei-peninsula",
+    "svgElementId": "泾渭半岛",
+    "svgContainer": "Line_10",
+    "displayName": "泾渭半岛",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-10"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 1922.01,
+      "y": 269.67,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/jingwei-peninsula.jpg",
+    "sourceImageFile": "assets/source/image/10-泾渭半岛.jpg"
+  },
+  {
+    "stationId": "shuiliu",
+    "svgElementId": "水流",
+    "svgContainer": "Line_10",
+    "displayName": "水流",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-10"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 1844.25,
+      "y": 312.47,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/shuiliu.jpg",
+    "sourceImageFile": "assets/source/image/10-水流.jpg"
+  },
+  {
+    "stationId": "xibu",
+    "svgElementId": "西堡",
+    "svgContainer": "Line_10",
+    "displayName": "西堡",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-10"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 1758.68,
+      "y": 312.62,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xibu.jpg",
+    "sourceImageFile": "assets/source/image/10-西堡.jpg"
+  },
+  {
+    "stationId": "weiyanghu",
+    "svgElementId": "未央湖",
+    "svgContainer": "Line_10",
+    "displayName": "未央湖",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-10"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 1669.49,
+      "y": 312.62,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/weiyanghu.jpg",
+    "sourceImageFile": "assets/source/image/10-未央湖.jpg"
+  },
+  {
+    "stationId": "jingjiabao",
+    "svgElementId": "景家堡",
+    "svgContainer": "Line_10",
+    "displayName": "景家堡",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-10"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 1585.49,
+      "y": 403.66,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/jingjiabao.jpg",
+    "sourceImageFile": "assets/source/image/10-景家堡.jpg"
+  },
+  {
+    "stationId": "hongqi-factory",
+    "svgElementId": "红旗厂",
+    "svgContainer": "Line_10",
+    "displayName": "红旗厂",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-10"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 1585.49,
+      "y": 573.21,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/hongqi-factory.jpg",
+    "sourceImageFile": "assets/source/image/10-红旗厂.jpg"
+  },
+  {
+    "stationId": "tuanjiecun",
+    "svgElementId": "团结村",
+    "svgContainer": "Line_10",
+    "displayName": "团结村",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-10"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 1585.49,
+      "y": 641.18,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/tuanjiecun.jpg",
+    "sourceImageFile": "assets/source/image/10-团结村.jpg"
+  },
+  {
+    "stationId": "maoerzhong",
+    "svgElementId": "帽珥冢",
+    "svgContainer": "Line_10",
+    "displayName": "帽珥冢",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-10"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 1585.49,
+      "y": 709.16,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/maoerzhong.jpg",
+    "sourceImageFile": "assets/source/image/10-帽珥冢.jpg"
+  },
+  {
+    "stationId": "xiliu",
+    "svgElementId": "细柳",
+    "svgContainer": "Line_15",
+    "displayName": "细柳",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-15"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 465.17,
+      "y": 1811.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xiliu.jpg",
+    "sourceImageFile": "assets/source/image/15-细柳.jpg"
+  },
+  {
+    "stationId": "fujunmiao",
+    "svgElementId": "府君庙",
+    "svgContainer": "Line_15",
+    "displayName": "府君庙",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-15"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 543.6,
+      "y": 1811.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/fujunmiao.jpg",
+    "sourceImageFile": "assets/source/image/15-府君庙.jpg"
+  },
+  {
+    "stationId": "zhucun-west",
+    "svgElementId": "祝村西",
+    "svgContainer": "Line_15",
+    "displayName": "祝村西",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-15"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 619.44,
+      "y": 1811.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/zhucun-west.jpg",
+    "sourceImageFile": "assets/source/image/15-祝村西.jpg"
+  },
+  {
+    "stationId": "guodu",
+    "svgElementId": "郭杜",
+    "svgContainer": "Line_15",
+    "displayName": "郭杜",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-15"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 892.88,
+      "y": 1811.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/guodu.jpg",
+    "sourceImageFile": "assets/source/image/15-郭杜.jpg"
+  },
+  {
+    "stationId": "sakura-square",
+    "svgElementId": "樱花广场",
+    "svgContainer": "Line_15",
+    "displayName": "樱花广场",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-15"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 995.52,
+      "y": 1811.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/sakura-square.jpg",
+    "sourceImageFile": "assets/source/image/15-樱花广场.jpg"
+  },
+  {
+    "stationId": "xupt",
+    "svgElementId": "邮电大学",
+    "svgContainer": "Line_15",
+    "displayName": "邮电大学",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-15"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 1098.16,
+      "y": 1811.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xupt.jpg",
+    "sourceImageFile": "assets/source/image/15-邮电大学.jpg"
+  },
+  {
+    "stationId": "changan-square",
+    "svgElementId": "长安广场",
+    "svgContainer": "Line_15",
+    "displayName": "长安广场",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-15"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 1200.79,
+      "y": 1811.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/changan-square.jpg",
+    "sourceImageFile": "assets/source/image/15-长安广场.jpg"
+  },
+  {
+    "stationId": "huangzipo",
+    "svgElementId": "皇子坡",
+    "svgContainer": "Line_15",
+    "displayName": "皇子坡",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-15"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 1417.63,
+      "y": 1811.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/huangzipo.jpg",
+    "sourceImageFile": "assets/source/image/15-皇子坡.jpg"
+  },
+  {
+    "stationId": "dongzhaoyu",
+    "svgElementId": "东兆余",
+    "svgContainer": "Line_15",
+    "displayName": "东兆余",
+    "category": "metro",
+    "isInterchange": false,
+    "lines": [
+      "line-15"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 1677.44,
+      "y": 1811.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/dongzhaoyu.jpg",
+    "sourceImageFile": "assets/source/image/15-东兆余.jpg"
+  },
+  {
+    "stationId": "xian-north",
+    "svgElementId": "西安北站-2",
+    "svgContainer": "Interchange/First_belong_to_Line_2",
+    "displayName": "西安北站",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-2",
+      "line-4",
+      "line-14"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.26,
+      "y": 506.36,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xian-north.jpg",
+    "sourceImageFile": "assets/source/image/0-西安北站.jpg"
+  },
+  {
+    "stationId": "xingzheng-center",
+    "svgElementId": "行政中心",
+    "svgContainer": "Interchange/First_belong_to_Line_2",
+    "displayName": "行政中心",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-2",
+      "line-4"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "path",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.3,
+      "y": 683.67,
+      "width": 34.01,
+      "height": 34.03
+    },
+    "imagePath": "/emblems/xingzheng-center.jpg",
+    "sourceImageFile": "assets/source/image/0-行政中心.jpg"
+  },
+  {
+    "stationId": "youth-center",
+    "svgElementId": "青少年中心",
+    "svgContainer": "Interchange/First_belong_to_Line_2",
+    "displayName": "青少年中心",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-2",
+      "line-8"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "path",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.27,
+      "y": 816.61,
+      "width": 34.01,
+      "height": 34.06
+    },
+    "imagePath": "/emblems/youth-center.jpg",
+    "sourceImageFile": "assets/source/image/0-青少年中心.jpg"
+  },
+  {
+    "stationId": "beidajie",
+    "svgElementId": "北大街",
+    "svgContainer": "Interchange/First_belong_to_Line_2",
+    "displayName": "北大街",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-1",
+      "line-2"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1323.52,
+      "y": 1106.35,
+      "width": 35.44,
+      "height": 35.44
+    },
+    "imagePath": "/emblems/beidajie.jpg",
+    "sourceImageFile": "assets/source/image/0-北大街.jpg"
+  },
+  {
+    "stationId": "zhonglou",
+    "svgElementId": "钟楼",
+    "svgContainer": "Interchange/First_belong_to_Line_2",
+    "displayName": "钟楼",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-2",
+      "line-6"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.47,
+      "y": 1193.51,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/zhonglou.jpg",
+    "sourceImageFile": "assets/source/image/0-钟楼.jpg"
+  },
+  {
+    "stationId": "nanshaomen",
+    "svgElementId": "南稍门",
+    "svgContainer": "Interchange/First_belong_to_Line_2",
+    "displayName": "南稍门",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-2",
+      "line-5"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.47,
+      "y": 1326.22,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/nanshaomen.jpg",
+    "sourceImageFile": "assets/source/image/0-南稍门.jpg"
+  },
+  {
+    "stationId": "xiaozhai",
+    "svgElementId": "小寨",
+    "svgContainer": "Interchange/First_belong_to_Line_2",
+    "displayName": "小寨",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-2",
+      "line-3"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.47,
+      "y": 1458.94,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xiaozhai.jpg",
+    "sourceImageFile": "assets/source/image/0-小寨.jpg"
+  },
+  {
+    "stationId": "tv-tower",
+    "svgElementId": "电视塔",
+    "svgContainer": "Interchange/First_belong_to_Line_2",
+    "displayName": "电视塔",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-2",
+      "line-8"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.47,
+      "y": 1592.18,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/tv-tower.jpg",
+    "sourceImageFile": "assets/source/image/0-电视塔.jpg"
+  },
+  {
+    "stationId": "hangtiancheng",
+    "svgElementId": "航天城",
+    "svgContainer": "Interchange/First_belong_to_Line_2",
+    "displayName": "航天城",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-2",
+      "line-15"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1324.47,
+      "y": 1811.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/hangtiancheng.jpg",
+    "sourceImageFile": "assets/source/image/0-航天城.jpg"
+  },
+  {
+    "stationId": "fangzhicheng",
+    "svgElementId": "纺织城",
+    "svgContainer": "Interchange/First_belong_to_Line_1",
+    "displayName": "纺织城",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-1",
+      "line-6",
+      "line-9"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 2062.93,
+      "y": 1107.04,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/fangzhicheng.jpg",
+    "sourceImageFile": "assets/source/image/0-纺织城.jpg"
+  },
+  {
+    "stationId": "wanshou-lu",
+    "svgElementId": "万寿路",
+    "svgContainer": "Interchange/First_belong_to_Line_1",
+    "displayName": "万寿路",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-1",
+      "line-8"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1769.64,
+      "y": 1107.04,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/wanshou-lu.jpg",
+    "sourceImageFile": "assets/source/image/0-万寿路.jpg"
+  },
+  {
+    "stationId": "tonghuamen",
+    "svgElementId": "通化门",
+    "svgContainer": "Interchange/First_belong_to_Line_1",
+    "displayName": "通化门",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-1",
+      "line-3"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1649.76,
+      "y": 1106.31,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/tonghuamen.jpg",
+    "sourceImageFile": "assets/source/image/0-通化门.jpg"
+  },
+  {
+    "stationId": "wulukou",
+    "svgElementId": "五路口",
+    "svgContainer": "Interchange/First_belong_to_Line_1",
+    "displayName": "五路口",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-1",
+      "line-4"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1433.74,
+      "y": 1107.04,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/wulukou.jpg",
+    "sourceImageFile": "assets/source/image/0-五路口.jpg"
+  },
+  {
+    "stationId": "kaiyuanmen",
+    "svgElementId": "开远门",
+    "svgContainer": "Interchange/First_belong_to_Line_1",
+    "displayName": "开远门",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-1",
+      "line-8"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1013.08,
+      "y": 1107.04,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/kaiyuanmen.jpg",
+    "sourceImageFile": "assets/source/image/0-开远门.jpg"
+  },
+  {
+    "stationId": "shanglin-lu",
+    "svgElementId": "上林路",
+    "svgContainer": "Interchange/First_belong_to_Line_1",
+    "displayName": "上林路",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-1",
+      "line-16"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 604.84,
+      "y": 862.59,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/shanglin-lu.jpg",
+    "sourceImageFile": "assets/source/image/0-上林路.jpg"
+  },
+  {
+    "stationId": "shuangzhai",
+    "svgElementId": "双寨",
+    "svgContainer": "Interchange/First_belong_to_Line_3",
+    "displayName": "双寨",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-3",
+      "line-14"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "path",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1922.02,
+      "y": 505.23,
+      "width": 34.01,
+      "height": 34.01
+    },
+    "imagePath": "/emblems/shuangzhai.jpg",
+    "sourceImageFile": "assets/source/image/0-双寨.jpg"
+  },
+  {
+    "stationId": "guangtaimen",
+    "svgElementId": "广泰门",
+    "svgContainer": "Interchange/First_belong_to_Line_3",
+    "displayName": "广泰门",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-3",
+      "line-8"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1769.64,
+      "y": 850.7,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/guangtaimen.jpg",
+    "sourceImageFile": "assets/source/image/0-广泰门.jpg"
+  },
+  {
+    "stationId": "xianning-lu",
+    "svgElementId": "咸宁路",
+    "svgContainer": "Interchange/First_belong_to_Line_3",
+    "displayName": "咸宁路",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-3",
+      "line-6"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1649.76,
+      "y": 1241.99,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xianning-lu.jpg",
+    "sourceImageFile": "assets/source/image/0-咸宁路.jpg"
+  },
+  {
+    "stationId": "qinglongsi",
+    "svgElementId": "青龙寺",
+    "svgContainer": "Interchange/First_belong_to_Line_3",
+    "displayName": "青龙寺",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-3",
+      "line-5"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1608.8,
+      "y": 1428.08,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/qinglongsi.jpg",
+    "sourceImageFile": "assets/source/image/0-青龙寺.jpg"
+  },
+  {
+    "stationId": "dayanta",
+    "svgElementId": "大雁塔",
+    "svgContainer": "Interchange/First_belong_to_Line_3",
+    "displayName": "大雁塔",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-3",
+      "line-4"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1433.58,
+      "y": 1458.82,
+      "width": 33.64,
+      "height": 33.64
+    },
+    "imagePath": "/emblems/dayanta.jpg",
+    "sourceImageFile": "assets/source/image/0-大雁塔.jpg"
+  },
+  {
+    "stationId": "keji-lu",
+    "svgElementId": "科技路",
+    "svgContainer": "Interchange/First_belong_to_Line_3",
+    "displayName": "科技路",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-3",
+      "line-6"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1092.11,
+      "y": 1426.84,
+      "width": 33.52,
+      "height": 33.52
+    },
+    "imagePath": "/emblems/keji-lu.jpg",
+    "sourceImageFile": "assets/source/image/0-科技路.jpg"
+  },
+  {
+    "stationId": "yanpingmen",
+    "svgElementId": "延平门",
+    "svgContainer": "Interchange/First_belong_to_Line_3",
+    "displayName": "延平门",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-3",
+      "line-8"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1013.08,
+      "y": 1376.14,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/yanpingmen.jpg",
+    "sourceImageFile": "assets/source/image/0-延平门.jpg"
+  },
+  {
+    "stationId": "yuhuazhai",
+    "svgElementId": "鱼化寨-2",
+    "svgContainer": "Interchange/First_belong_to_Line_3",
+    "displayName": "鱼化寨",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-3"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": "可出站换乘高新云巴（独立计费）",
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 866.97,
+      "y": 1376.14,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/yuhuazhai.jpg",
+    "sourceImageFile": "assets/source/image/3-鱼化寨.jpg"
+  },
+  {
+    "stationId": "yujiazhai",
+    "svgElementId": "余家寨",
+    "svgContainer": "Interchange/First_belong_to_Line_4",
+    "displayName": "余家寨",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-4",
+      "line-8"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1488.52,
+      "y": 816.61,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/yujiazhai.jpg",
+    "sourceImageFile": "assets/source/image/0-余家寨.jpg"
+  },
+  {
+    "stationId": "dachashi",
+    "svgElementId": "大差市",
+    "svgContainer": "Interchange/First_belong_to_Line_4",
+    "displayName": "大差市",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-4",
+      "line-6"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1433.74,
+      "y": 1193.51,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/dachashi.jpg",
+    "sourceImageFile": "assets/source/image/0-大差市.jpg"
+  },
+  {
+    "stationId": "xauat-lijiacun",
+    "svgElementId": "建筑科技大学·李家村",
+    "svgContainer": "Interchange/First_belong_to_Line_4",
+    "displayName": "建筑科技大学·李家村",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-4",
+      "line-5"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1433.74,
+      "y": 1326.22,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xauat-lijiacun.jpg",
+    "sourceImageFile": "assets/source/image/0-建筑科技大学·李家村.jpg"
+  },
+  {
+    "stationId": "qujiangchi-west",
+    "svgElementId": "曲江池西",
+    "svgContainer": "Interchange/First_belong_to_Line_4",
+    "displayName": "曲江池西",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-4",
+      "line-8"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1511.45,
+      "y": 1592.18,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/qujiangchi-west.jpg",
+    "sourceImageFile": "assets/source/image/0-曲江池西.jpg"
+  },
+  {
+    "stationId": "east-changan-jie",
+    "svgElementId": "东长安街",
+    "svgContainer": "Interchange/First_belong_to_Line_4",
+    "displayName": "东长安街",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-4",
+      "line-15"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1512.03,
+      "y": 1811.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/east-changan-jie.jpg",
+    "sourceImageFile": "assets/source/image/0-东长安街.jpg"
+  },
+  {
+    "stationId": "happy-valley",
+    "svgElementId": "欢乐谷",
+    "svgContainer": "Interchange/First_belong_to_Line_5",
+    "displayName": "欢乐谷",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-5",
+      "line-16"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 465.17,
+      "y": 1335.9,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/happy-valley.jpg",
+    "sourceImageFile": "assets/source/image/0-欢乐谷.jpg"
+  },
+  {
+    "stationId": "epanggong-south",
+    "svgElementId": "阿房宫南",
+    "svgContainer": "Interchange/First_belong_to_Line_5",
+    "displayName": "阿房宫南",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-5",
+      "line-xh"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 779.34,
+      "y": 1278.99,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/epanggong-south.jpg",
+    "sourceImageFile": "assets/source/image/0-阿房宫南.jpg"
+  },
+  {
+    "stationId": "jinguangmen",
+    "svgElementId": "金光门",
+    "svgContainer": "Interchange/First_belong_to_Line_5",
+    "displayName": "金光门",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-5",
+      "line-8"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1012.13,
+      "y": 1278.14,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/jinguangmen.jpg",
+    "sourceImageFile": "assets/source/image/0-金光门.jpg"
+  },
+  {
+    "stationId": "matengkong",
+    "svgElementId": "马腾空",
+    "svgContainer": "Interchange/First_belong_to_Line_5",
+    "displayName": "马腾空",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-5",
+      "line-8"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1809.81,
+      "y": 1458.9,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/matengkong.jpg",
+    "sourceImageFile": "assets/source/image/0-马腾空.jpg"
+  },
+  {
+    "stationId": "guodu-west",
+    "svgElementId": "郭杜西",
+    "svgContainer": "Interchange/First_belong_to_Line_6",
+    "displayName": "郭杜西",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-6",
+      "line-15"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 765.94,
+      "y": 1811.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/guodu-west.jpg",
+    "sourceImageFile": "assets/source/image/0-郭杜西.jpg"
+  },
+  {
+    "stationId": "provincial-stadium",
+    "svgElementId": "省体育馆",
+    "svgContainer": "Interchange/First_belong_to_Line_6",
+    "displayName": "省体育馆",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-6",
+      "line-8"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1051.72,
+      "y": 1591.33,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/provincial-stadium.jpg",
+    "sourceImageFile": "assets/source/image/0-省体育馆.jpg"
+  },
+  {
+    "stationId": "wanshou-south-lu",
+    "svgElementId": "万寿南路",
+    "svgContainer": "Interchange/First_belong_to_Line_6",
+    "displayName": "万寿南路",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-6",
+      "line-8"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "path",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1769.24,
+      "y": 1242.0,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/wanshou-south-lu.jpg",
+    "sourceImageFile": "assets/source/image/0-万寿南路.jpg"
+  },
+  {
+    "stationId": "zhangba-4-lu",
+    "svgElementId": "丈八四路-2",
+    "svgContainer": "Interchange/First_belong_to_Line_6",
+    "displayName": "丈八四路",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-6"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": "可出站换乘高新云巴（独立计费）",
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 892.88,
+      "y": 1628.89,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/zhangba-4-lu.jpg",
+    "sourceImageFile": "assets/source/image/6-丈八四路.jpg"
+  },
+  {
+    "stationId": "nwpu",
+    "svgElementId": "西北工业大学_both_owned_by_5_6",
+    "svgContainer": "Interchange",
+    "displayName": "西北工业大学",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-5",
+      "line-6"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1129.81,
+      "y": 1326.36,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/nwpu.jpg",
+    "sourceImageFile": "assets/source/image/0-西北工业大学.jpg"
+  },
+  {
+    "stationId": "jingshangcun",
+    "svgElementId": "井上村_First_belong_to_Line_10",
+    "svgContainer": "Interchange",
+    "displayName": "井上村",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-8",
+      "line-10"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1585.44,
+      "y": 816.61,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/jingshangcun.jpg",
+    "sourceImageFile": "assets/source/image/0-井上村.jpg"
+  },
+  {
+    "stationId": "xatu-wude-lu",
+    "svgElementId": "西安工大·武德路_First_belong_to_Line_14",
+    "svgContainer": "Interchange",
+    "displayName": "西安工大·武德路",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-10",
+      "line-14"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": null,
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 1585.49,
+      "y": 505.23,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/xatu-wude-lu.jpg",
+    "sourceImageFile": "assets/source/image/0-西安工大·武德路.jpg"
+  },
+  {
+    "stationId": "zhucun",
+    "svgElementId": "祝村_First_belong_to_Line_15",
+    "svgContainer": "Interchange",
+    "displayName": "祝村",
+    "category": "metro",
+    "isInterchange": true,
+    "lines": [
+      "line-15"
+    ],
+    "linesStatus": "verified-by-author",
+    "linesVerifiedDate": "2026-12-25",
+    "transferNote": "可出站换乘高新云巴（独立计费）",
+    "hubType": null,
+    "plateTag": "rect",
+    "hasNameLogoSubgroups": true,
+    "bbox": {
+      "x": 696.58,
+      "y": 1811.28,
+      "width": 34.02,
+      "height": 34.02
+    },
+    "imagePath": "/emblems/zhucun.jpg",
+    "sourceImageFile": "assets/source/image/15-祝村.jpg"
+  },
+  {
+    "stationId": "yb-hengye-avenue",
+    "svgElementId": "恒业大道",
+    "svgContainer": "Line_YB",
+    "displayName": "恒业大道",
+    "category": "yunba",
+    "isInterchange": false,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "高新云巴独立计费，暂不纳入地铁票价与路径规划",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 657.98,
+      "y": 1897.4,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "yb-zhucun",
+    "svgElementId": "祝村",
+    "svgContainer": "Line_YB",
+    "displayName": "祝村",
+    "category": "yunba",
+    "isInterchange": true,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "可出站换乘西安地铁（独立计费）",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 682.59,
+      "y": 1812.84,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "yb-biyuan-2-lu",
+    "svgElementId": "毕原二路",
+    "svgContainer": "Line_YB",
+    "displayName": "毕原二路",
+    "category": "yunba",
+    "isInterchange": false,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "高新云巴独立计费，暂不纳入地铁票价与路径规划",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 726.13,
+      "y": 1774.7,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "yb-xitai-lu",
+    "svgElementId": "西太路",
+    "svgContainer": "Line_YB",
+    "displayName": "西太路",
+    "category": "yunba",
+    "isInterchange": false,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "高新云巴独立计费，暂不纳入地铁票价与路径规划",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 800.52,
+      "y": 1774.7,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "yb-fazhan-avenue",
+    "svgElementId": "发展大道",
+    "svgContainer": "Line_YB",
+    "displayName": "发展大道",
+    "category": "yunba",
+    "isInterchange": false,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "高新云巴独立计费，暂不纳入地铁票价与路径规划",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 859.16,
+      "y": 1774.7,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "yb-times-square",
+    "svgElementId": "时代广场",
+    "svgContainer": "Line_YB",
+    "displayName": "时代广场",
+    "category": "yunba",
+    "isInterchange": false,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "高新云巴独立计费，暂不纳入地铁票价与路径规划",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 894.08,
+      "y": 1761.44,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "yb-ziwei-garden-city",
+    "svgElementId": "紫薇田园都市",
+    "svgContainer": "Line_YB",
+    "displayName": "紫薇田园都市",
+    "category": "yunba",
+    "isInterchange": false,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "高新云巴独立计费，暂不纳入地铁票价与路径规划",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 906.35,
+      "y": 1729.44,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "yb-fucun",
+    "svgElementId": "付村",
+    "svgContainer": "Line_YB",
+    "displayName": "付村",
+    "category": "yunba",
+    "isInterchange": false,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "高新云巴独立计费，暂不纳入地铁票价与路径规划",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 906.35,
+      "y": 1703.9,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "yb-zhangba-4-lu",
+    "svgElementId": "丈八四路",
+    "svgContainer": "Line_YB",
+    "displayName": "丈八四路",
+    "category": "yunba",
+    "isInterchange": true,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "可出站换乘西安地铁（独立计费）",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 906.35,
+      "y": 1616.3,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "yb-zhangba-5-lu",
+    "svgElementId": "丈八五路",
+    "svgContainer": "Line_YB",
+    "displayName": "丈八五路",
+    "category": "yunba",
+    "isInterchange": false,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "高新云巴独立计费，暂不纳入地铁票价与路径规划",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 875.73,
+      "y": 1560.02,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "yb-dongtan",
+    "svgElementId": "东滩",
+    "svgContainer": "Line_YB",
+    "displayName": "东滩",
+    "category": "yunba",
+    "isInterchange": false,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "高新云巴独立计费，暂不纳入地铁票价与路径规划",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 836.47,
+      "y": 1560.02,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "yb-zhangba-7-lu",
+    "svgElementId": "丈八七路",
+    "svgContainer": "Line_YB",
+    "displayName": "丈八七路",
+    "category": "yunba",
+    "isInterchange": false,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "高新云巴独立计费，暂不纳入地铁票价与路径规划",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 797.21,
+      "y": 1560.02,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "yb-jinye-lu-west",
+    "svgElementId": "锦业路西",
+    "svgContainer": "Line_YB",
+    "displayName": "锦业路西",
+    "category": "yunba",
+    "isInterchange": false,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "高新云巴独立计费，暂不纳入地铁票价与路径规划",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 775.67,
+      "y": 1530.2,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "yb-software-new-city",
+    "svgElementId": "软件新城",
+    "svgContainer": "Line_YB",
+    "displayName": "软件新城",
+    "category": "yunba",
+    "isInterchange": false,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "高新云巴独立计费，暂不纳入地铁票价与路径规划",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 775.53,
+      "y": 1500.72,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "yb-provincial-library-hitech",
+    "svgElementId": "省图高新馆",
+    "svgContainer": "Line_YB",
+    "displayName": "省图高新馆",
+    "category": "yunba",
+    "isInterchange": false,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "高新云巴独立计费，暂不纳入地铁票价与路径规划",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 775.53,
+      "y": 1471.23,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "yb-tiangu-4-lu",
+    "svgElementId": "天谷四路",
+    "svgContainer": "Line_YB",
+    "displayName": "天谷四路",
+    "category": "yunba",
+    "isInterchange": false,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "高新云巴独立计费，暂不纳入地铁票价与路径规划",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 775.53,
+      "y": 1441.75,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "yb-xichao",
+    "svgElementId": "西晁",
+    "svgContainer": "Line_YB",
+    "displayName": "西晁",
+    "category": "yunba",
+    "isInterchange": false,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "高新云巴独立计费，暂不纳入地铁票价与路径规划",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 805.15,
+      "y": 1412.43,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "yb-yuhuazhai",
+    "svgElementId": "鱼化寨",
+    "svgContainer": "Line_YB",
+    "displayName": "鱼化寨",
+    "category": "yunba",
+    "isInterchange": true,
+    "lines": [
+      "line-yb"
+    ],
+    "linesStatus": "verified-from-svg",
+    "linesVerifiedDate": "2026-12-23",
+    "transferNote": "可出站换乘西安地铁（独立计费）",
+    "hubType": null,
+    "plateTag": "circle",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 879.2,
+      "y": 1412.43,
+      "width": 7.08,
+      "height": 7.08
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "hub-xian-north",
+    "svgElementId": "西安北站",
+    "svgContainer": "NOTE",
+    "displayName": "西安北站（铁路枢纽）",
+    "category": "hub",
+    "isInterchange": false,
+    "lines": [],
+    "linesStatus": "not-applicable",
+    "linesVerifiedDate": null,
+    "transferNote": "交通枢纽图标（枢纽详情待后续阶段补充）",
+    "hubType": "rail",
+    "plateTag": "none",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 1429.69,
+      "y": 484.18,
+      "width": 19.65,
+      "height": 22.81
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "hub-xianyang-west",
+    "svgElementId": "咸阳西站",
+    "svgContainer": "NOTE",
+    "displayName": "咸阳西站（铁路枢纽）",
+    "category": "hub",
+    "isInterchange": false,
+    "lines": [],
+    "linesStatus": "not-applicable",
+    "linesVerifiedDate": null,
+    "transferNote": "交通枢纽图标（枢纽详情待后续阶段补充）",
+    "hubType": "rail",
+    "plateTag": "none",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 167.9,
+      "y": 740.53,
+      "width": 19.63,
+      "height": 22.75
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "hub-xian-railway-station",
+    "svgElementId": "西安站",
+    "svgContainer": "NOTE",
+    "displayName": "西安站（铁路枢纽）",
+    "category": "hub",
+    "isInterchange": false,
+    "lines": [],
+    "linesStatus": "not-applicable",
+    "linesVerifiedDate": null,
+    "transferNote": "交通枢纽图标（枢纽详情待后续阶段补充）",
+    "hubType": "rail",
+    "plateTag": "none",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 1543.43,
+      "y": 1047.62,
+      "width": 19.64,
+      "height": 22.78
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "hub-xian-east",
+    "svgElementId": "西安东站",
+    "svgContainer": "NOTE",
+    "displayName": "西安东站（铁路枢纽）",
+    "category": "hub",
+    "isInterchange": false,
+    "lines": [],
+    "linesStatus": "not-applicable",
+    "linesVerifiedDate": null,
+    "transferNote": "交通枢纽图标（枢纽详情待后续阶段补充）",
+    "hubType": "rail",
+    "plateTag": "none",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 2129.79,
+      "y": 1598.99,
+      "width": 19.63,
+      "height": 22.85
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "hub-airport-t1-t2-t3",
+    "svgElementId": "西安咸阳机场",
+    "svgContainer": "NOTE",
+    "displayName": "西安咸阳国际机场（T1、T2、T3）",
+    "category": "hub",
+    "isInterchange": false,
+    "lines": [],
+    "linesStatus": "not-applicable",
+    "linesVerifiedDate": null,
+    "transferNote": "交通枢纽图标（枢纽详情待后续阶段补充）",
+    "hubType": "airport",
+    "plateTag": "none",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 503.87,
+      "y": 201.74,
+      "width": 28.37,
+      "height": 28.38
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  },
+  {
+    "stationId": "hub-airport-t5",
+    "svgElementId": "西安咸阳机场-2",
+    "svgContainer": "NOTE",
+    "displayName": "西安咸阳国际机场（T5）",
+    "category": "hub",
+    "isInterchange": false,
+    "lines": [],
+    "linesStatus": "not-applicable",
+    "linesVerifiedDate": null,
+    "transferNote": "交通枢纽图标（枢纽详情待后续阶段补充）",
+    "hubType": "airport",
+    "plateTag": "none",
+    "hasNameLogoSubgroups": false,
+    "bbox": {
+      "x": 744.44,
+      "y": 195.53,
+      "width": 28.39,
+      "height": 28.31
+    },
+    "imagePath": null,
+    "sourceImageFile": null
+  }
+]

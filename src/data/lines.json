@@ -1,0 +1,128 @@
+[
+  {
+    "lineId": "line-1",
+    "svgLayerId": "Line_1",
+    "displayName": "1号线",
+    "shortLabel": "1",
+    "color": "#008cd3",
+    "systemType": "metro",
+    "fareNote": null
+  },
+  {
+    "lineId": "line-2",
+    "svgLayerId": "Line_2",
+    "displayName": "2号线",
+    "shortLabel": "2",
+    "color": "#e60012",
+    "systemType": "metro",
+    "fareNote": null
+  },
+  {
+    "lineId": "line-3",
+    "svgLayerId": "Line_3",
+    "displayName": "3号线",
+    "shortLabel": "3",
+    "color": "#c265a4",
+    "systemType": "metro",
+    "fareNote": null
+  },
+  {
+    "lineId": "line-4",
+    "svgLayerId": "Line_4",
+    "displayName": "4号线",
+    "shortLabel": "4",
+    "color": "#38b09e",
+    "systemType": "metro",
+    "fareNote": null
+  },
+  {
+    "lineId": "line-5",
+    "svgLayerId": "Line_5",
+    "displayName": "5号线",
+    "shortLabel": "5",
+    "color": "#c4d700",
+    "systemType": "metro",
+    "fareNote": null
+  },
+  {
+    "lineId": "line-6",
+    "svgLayerId": "Line_6",
+    "displayName": "6号线",
+    "shortLabel": "6",
+    "color": "#757cbb",
+    "systemType": "metro",
+    "fareNote": null
+  },
+  {
+    "lineId": "line-8",
+    "svgLayerId": "Line_8",
+    "displayName": "8号线（环线）",
+    "shortLabel": "8",
+    "color": "#ddac1b",
+    "systemType": "metro",
+    "fareNote": null
+  },
+  {
+    "lineId": "line-9",
+    "svgLayerId": "Line_9",
+    "displayName": "9号线",
+    "shortLabel": "9",
+    "color": "#f39605",
+    "systemType": "metro",
+    "fareNote": null
+  },
+  {
+    "lineId": "line-10",
+    "svgLayerId": "Line_10",
+    "displayName": "10号线",
+    "shortLabel": "10",
+    "color": "#16984c",
+    "systemType": "metro",
+    "fareNote": null
+  },
+  {
+    "lineId": "line-14",
+    "svgLayerId": "Line_14",
+    "displayName": "14号线（机场线）",
+    "shortLabel": "14",
+    "color": "#19b6c7",
+    "systemType": "metro",
+    "fareNote": null
+  },
+  {
+    "lineId": "line-15",
+    "svgLayerId": "Line_15",
+    "displayName": "15号线",
+    "shortLabel": "15",
+    "color": "#d35f80",
+    "systemType": "metro",
+    "fareNote": null
+  },
+  {
+    "lineId": "line-16",
+    "svgLayerId": "Line_16",
+    "displayName": "16号线",
+    "shortLabel": "16",
+    "color": "#ef8260",
+    "systemType": "metro",
+    "fareNote": null
+  },
+  {
+    "lineId": "line-xh",
+    "svgLayerId": "Line_XH",
+    "displayName": "西户线",
+    "shortLabel": "西户",
+    "color": "#68235d",
+    "systemType": "metro",
+    "fareNote": null
+  },
+  {
+    "lineId": "line-yb",
+    "svgLayerId": "Line_YB",
+    "displayName": "高新云巴",
+    "shortLabel": "云巴",
+    "color": "#94cff1",
+    "systemType": "yunba",
+    "fareNote": "独立计费，暂不纳入地铁线网票价与路径规划"
+  }
+]

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phase 0 · 西安地铁站徽 SVG 交互原型</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="top-bar">
+      <div class="title-block">
+        <h1>Phase 0 最小交互原型（只读源 SVG 验证）</h1>
+        <p class="subtitle">
+          通过 <code>&lt;object type="image/svg+xml"&gt;</code> 加载源 SVG，仅在内存 DOM 中绑定事件与临时高亮。
+        </p>
+      </div>
+      <div class="status-pill" id="load-status">加载源 SVG 中…</div>
+    </header>
+
+    <main class="layout">
+      <section class="map-pane">
+        <div class="map-toolbar">
+          <div class="mode-switch" role="group" aria-label="交互方案切换">
+            <button type="button" class="btn active" id="mode-group">方案 1：父级 &lt;g&gt; 直接点击</button>
+            <button type="button" class="btn" id="mode-hotspot">方案 2：克隆底板透明热点</button>
+          </div>
+          <label class="checkbox-label">
+            <input type="checkbox" id="toggle-outline" checked />
+            显示热点/边界调试描边
+          </label>
+          <div class="zoom-controls">
+            <button type="button" class="btn" id="btn-fit">适应全图</button>
+            <button type="button" class="btn" id="btn-clear">清除选中</button>
+          </div>
+        </div>
+
+        <div class="map-stage" id="map-stage">
+          <object
+            id="metro-svg-object"
+            class="metro-object"
+            type="image/svg+xml"
+            data="../assets/source/xian-metro-station-emblems.svg?v=20261223"
+            aria-label="西安地铁站徽线网图"
+          >
+            浏览器无法通过 object 加载 SVG，请使用本地 HTTP 服务打开本页面。
+          </object>
+        </div>
+      </section>
+
+      <aside class="inspector">
+        <section class="panel">
+          <h2>测试站点快速定位</h2>
+          <p class="hint">点击按钮放大到对应车站，然后分别尝试点击站徽、站名和白色底板。</p>
+          <div class="station-list" id="station-buttons"></div>
+        </section>
+
+        <section class="panel">
+          <h2>当前选中结果</h2>
+          <dl class="detail-grid" id="selection-info">
+            <dt>候选名称</dt>
+            <dd id="info-name">尚未选中</dd>
+            <dt>SVG group ID</dt>
+            <dd id="info-id">-</dd>
+            <dt>名称来源</dt>
+            <dd id="info-source">-</dd>
+            <dt>所属图层</dt>
+            <dd id="info-layer">-</dd>
+            <dt>结构类型</dt>
+            <dd id="info-structure">-</dd>
+            <dt>交互方案</dt>
+            <dd id="info-mode">-</dd>
+            <dt>实际命中元素</dt>
+            <dd id="info-target">-</dd>
+            <dt>底板 getBBox</dt>
+            <dd id="info-bbox">-</dd>
+            <dt>点击计数</dt>
+            <dd id="info-count">0</dd>
+          </dl>
+        </section>
+
+        <section class="panel">
+          <h2>事件日志（最近 12 条）</h2>
+          <ol class="event-log" id="event-log"></ol>
+        </section>
+      </aside>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
